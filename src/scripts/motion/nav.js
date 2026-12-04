@@ -55,7 +55,39 @@ function initReferenceTransition() {
   });
 }
 
+// FAQ-Artikel: Das Inhaltsverzeichnis markiert den aktuellen Abschnitt.
+function initTocHighlight() {
+  const links = Array.from(document.querySelectorAll('.faq-article__nav a[href^="#"]'));
+  if (links.length === 0 || !('IntersectionObserver' in window)) return;
+
+  const byId = new Map();
+  links.forEach((link) => {
+    try {
+      const target = document.getElementById(decodeURIComponent(link.hash.slice(1)));
+      if (target) byId.set(target, link);
+    } catch {
+      // Ungültige Sprungmarke: überspringen.
+    }
+  });
+  if (byId.size === 0) return;
+
+  // Aktuell ist die letzte Überschrift oberhalb der 30-%-Linie.
+  const mark = () => {
+    const line = window.innerHeight * 0.3;
+    let current = null;
+    byId.forEach((_, section) => {
+      if (section.getBoundingClientRect().top <= line) current = section;
+    });
+    links.forEach((link) => link.removeAttribute('aria-current'));
+    if (current) byId.get(current).setAttribute('aria-current', 'true');
+  };
+
+  const observer = new IntersectionObserver(mark, { rootMargin: '0px 0px -70% 0px' });
+  byId.forEach((_, section) => observer.observe(section));
+}
+
 export function initNav() {
   initNavIndicator();
   initReferenceTransition();
+  initTocHighlight();
 }

@@ -160,10 +160,11 @@ const schema = JSON.stringify({
         </p>
       </div>
 
-      <div class="faq-grid" aria-label="FAQ-Übersicht">
+      <div class="faq-grid fade-up" data-reveal="group" aria-label="FAQ-Übersicht">
         {faqEntries.map((entry, index) => (
           <a
-            class={`faq-card fade-up ${index > 0 ? `delay-${Math.min(index, 4) * 100}` : ''}`.trim()}
+            class="faq-card"
+            data-spotlight
             href={entry.href}
             aria-labelledby={`${entry.id}-title`}
           >

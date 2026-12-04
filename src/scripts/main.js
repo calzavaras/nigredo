@@ -221,7 +221,7 @@ function initNavigation() {
 }
 
 function initCardSpotlight() {
-  const cards = Array.from(document.querySelectorAll('.card'));
+  const cards = Array.from(document.querySelectorAll('[data-spotlight]'));
   if (cards.length === 0) return;
 
   const supportsInteractiveSpotlight =

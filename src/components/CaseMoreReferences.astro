@@ -9,9 +9,9 @@ const others = [1, 2, 3].map(offset => references[(currentIndex + offset + refer
 const moreImageSizes = '(max-width: 700px) calc(100vw - 48px), (max-width: 1024px) 45vw, 340px';
 ---
 
-<div class="work-grid work-grid--three case-more-grid">
+<div class="work-grid work-grid--three case-more-grid fade-up" data-reveal="group">
   {others.map(reference => (
-    <article class="work-card" style={`--card-accent: ${reference.accent};`}>
+    <article class="work-card" data-spotlight style={`--card-accent: ${reference.accent};`}>
       <div class="work-card__visual">
         <ReferenzVisual reference={reference} sizes={moreImageSizes} />
       </div>

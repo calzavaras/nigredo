@@ -104,13 +104,13 @@ const schema = JSON.stringify({
         <p>{answer}</p>
       </header>
 
-      <nav class="faq-article__nav fade-up delay-100" aria-label="Inhaltsübersicht">
+      <nav class="faq-article__nav fade-up" aria-label="Inhaltsübersicht">
         {sections.map((section) => (
           <a href={`#${section.id}`}>{section.title}</a>
         ))}
       </nav>
 
-      <div class="faq-article__content fade-up delay-100">
+      <div class="faq-article__content fade-up">
         {sections.map((section) => (
           <>
             <h2 id={section.id}>{section.title}</h2>

@@ -736,7 +736,7 @@
 .case-page .case-hero-canvas {
   border-radius: 26px;
   border: 1px solid rgba(255, 255, 255, 0.08);
-  box-shadow: 0 50px 120px -60px color-mix(in srgb, var(--case-accent, var(--page-accent-a)) 70%, transparent);
+  box-shadow: 0 50px 120px -60px color-mix(in srgb, var(--case-accent, var(--page-accent-a)) 49%, transparent);
 }
 
 .case-page .case-hero-float {

@@ -45,6 +45,11 @@
     display: flex; align-items: center; gap: 32px;
     background: #151515; color: #f5f5f5; border: 1px solid #404040; border-radius: 14px;
   }
+  @media (prefers-reduced-motion: no-preference) {
+    .cookie-banner { transition: opacity var(--dur-2), translate var(--dur-2) var(--ease-out), display var(--dur-2) allow-discrete; }
+    .cookie-banner[hidden] { opacity: 0; translate: 0 16px; }
+    @starting-style { .cookie-banner:not([hidden]) { opacity: 0; translate: 0 16px; } }
+  }
   .cookie-banner__copy { flex: 1; }
   .cookie-banner h2, .cookie-dialog h2 { margin: 0 0 10px; font: 600 1.35rem/1.2 var(--font-heading); letter-spacing: -.025em; }
   .cookie-banner p, .cookie-dialog p { margin: 0; color: #bdbdbd; font-size: .9rem; line-height: 1.65; }

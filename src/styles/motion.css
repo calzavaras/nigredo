@@ -478,3 +478,64 @@ html.js-reveal [data-sketch]:not(.is-drawn) > :not(.sketch) {
     translate: 0 3%;
   }
 }
+
+/* ---------- Lichtkante am Mauszeiger («Weitere Projekte», FAQ) ---------- */
+
+[data-spotlight] {
+  position: relative;
+}
+
+[data-spotlight]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  pointer-events: none;
+  background: radial-gradient(
+    340px circle at var(--mouse-x, -400px) var(--mouse-y, -400px),
+    color-mix(in srgb, var(--card-accent, var(--page-accent-a)) 85%, transparent),
+    transparent 70%
+  );
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  opacity: 0;
+  transition: opacity var(--dur-2) ease;
+}
+
+[data-spotlight]:hover::after {
+  opacity: 1;
+}
+
+/* ---------- Lesefortschritt (nur FAQ-Artikel) ---------- */
+
+.read-progress {
+  display: none;
+}
+
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    body:has(.faq-article) .read-progress {
+      display: block;
+      position: fixed;
+      inset: 0 0 auto 0;
+      height: 2px;
+      z-index: 1001;
+      background: var(--page-title-gradient);
+      transform-origin: 0 50%;
+      animation: read-progress linear both;
+      animation-timeline: scroll(root);
+    }
+  }
+}
+
+@keyframes read-progress {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+.faq-article__nav a[aria-current="true"] {
+  color: #fff;
+}
