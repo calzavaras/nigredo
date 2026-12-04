@@ -518,11 +518,11 @@ html.js-reveal [data-sketch]:not(.is-drawn) > :not(.sketch) {
 
 @keyframes portrait-drift {
   from {
-    translate: 0 -3%;
+    translate: 0 -2.5%;
   }
 
   to {
-    translate: 0 3%;
+    translate: 0 2.5%;
   }
 }
 

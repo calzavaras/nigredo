@@ -310,8 +310,15 @@
   gap: clamp(40px, 7vw, 104px);
 }
 
+.about-split:has(> .about-split__portrait) {
+  grid-template-columns: minmax(0, 400px) minmax(0, 1fr);
+  gap: clamp(40px, 8vw, 120px);
+}
+
 .about-split__portrait {
   position: relative;
+  width: 100%;
+  max-width: 400px;
   margin: 0;
   aspect-ratio: 4 / 5;
   border-radius: 28px;
@@ -320,12 +327,15 @@
   box-shadow: 0 50px 120px -60px oklch(62% 0.25 320 / 0.7);
 }
 
+/* Das Original ist 1000 px breit. Rahmen (höchstens 400 px) und Zoom sind so gewählt, dass das
+   Bild auf 2x-Bildschirmen nahezu pixelgenau statt hochgerechnet erscheint. Der kleine Zoom
+   lässt Raum für die Bildbewegung beim Scrollen. */
 .about-split__portrait img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: 50% 30%;
-  transform: scale(1.18);
+  transform: scale(1.06);
 }
 
 .about-split__portrait::after {
@@ -398,8 +408,12 @@
     grid-template-columns: 1fr;
   }
 
+  .about-split:has(> .about-split__portrait) {
+    grid-template-columns: 1fr;
+  }
+
   .about-split__portrait {
-    max-width: 420px;
+    max-width: 380px;
   }
 }
 

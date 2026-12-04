@@ -116,8 +116,8 @@ const schema = JSON.stringify({
     <div class="container about-split about-profile__grid">
       <figure class="about-split__portrait about-profile__portrait" data-sketch>
         <picture>
-          <source srcset="/assets/marco-calzavara-home-v5-photo-500.avif 500w, /assets/marco-calzavara-home-v5-photo-750.avif 750w" sizes="(max-width: 860px) 80vw, 460px" type="image/avif">
-          <source srcset="/assets/marco-calzavara-home-v5-photo-500.webp 500w, /assets/marco-calzavara-home-v5-photo-750.webp 750w" sizes="(max-width: 860px) 80vw, 460px" type="image/webp">
+          <source srcset="/assets/marco-calzavara-home-v5-photo-500.avif 500w, /assets/marco-calzavara-home-v5-photo-750.avif 750w, /assets/marco-calzavara-home-v5-photo-1000.avif 1000w" sizes="(max-width: 860px) min(120vw, 500px), 530px" type="image/avif">
+          <source srcset="/assets/marco-calzavara-home-v5-photo-500.webp 500w, /assets/marco-calzavara-home-v5-photo-750.webp 750w, /assets/marco-calzavara-home-v5-photo-1000.webp 1000w" sizes="(max-width: 860px) min(120vw, 500px), 530px" type="image/webp">
           <img
             src="/assets/marco-calzavara-home-v5-photo.jpg"
             alt="Marco Calzavara, Gründer und Inhaber von Nigredo in St. Gallen"
@@ -421,9 +421,4 @@ const schema = JSON.stringify({
     padding-top: clamp(80px, 10vw, 140px);
   }
 
-  @media (max-width: 860px) {
-    .about-profile__portrait {
-      max-width: 460px;
-    }
-  }
 </style>
