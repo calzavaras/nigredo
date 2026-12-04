@@ -456,3 +456,25 @@ html.js-reveal [data-sketch]:not(.is-drawn) > :not(.sketch) {
     scale: 1.08;
   }
 }
+
+/* ---------- Porträt: leichte Bildbewegung beim Scrollen ---------- */
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .about-split__portrait img {
+      animation: portrait-drift linear both;
+      animation-timeline: view();
+      animation-range: cover;
+    }
+  }
+}
+
+@keyframes portrait-drift {
+  from {
+    translate: 0 -3%;
+  }
+
+  to {
+    translate: 0 3%;
+  }
+}

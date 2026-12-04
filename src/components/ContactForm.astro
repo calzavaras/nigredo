@@ -77,7 +77,7 @@
     <div class="contact-form__success-icon" aria-hidden="true">
       <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
         <circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="1.5" />
-        <path d="M20 32l9 9 16-16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+        <path class="contact-form__check" pathLength="1" d="M20 32l9 9 16-16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
       </svg>
     </div>
     <h3>Deine Nachricht ist angekommen.</h3>
@@ -194,7 +194,56 @@
   }
 
   .contact-form__field {
+    position: relative;
     min-width: 0;
+  }
+
+  /* Fokus: eine feine Verlaufslinie zieht sich unter dem Feld auf. */
+  .contact-form__field::after {
+    content: "";
+    position: absolute;
+    left: 14px;
+    right: 14px;
+    bottom: 0;
+    height: 1px;
+    background: linear-gradient(90deg, var(--contact-a, var(--page-accent-a)), var(--contact-b, var(--page-accent-b)));
+    transform: scaleX(0);
+    transform-origin: 0 50%;
+    transition: transform var(--dur-2) var(--ease-out);
+    pointer-events: none;
+  }
+
+  .contact-form__field:focus-within::after {
+    transform: scaleX(1);
+  }
+
+  .contact-form__field:has(.contact-form__field-error:not([hidden]))::after {
+    display: none;
+  }
+
+  /* Erfolgsmeldung: Häkchen zeichnet sich, danach erscheint der Text. */
+  @media (prefers-reduced-motion: no-preference) {
+    .contact-form__success:not([hidden]) .contact-form__check {
+      stroke-dasharray: 1;
+      animation: check-draw 500ms var(--ease-out) 120ms backwards;
+    }
+
+    .contact-form__success:not([hidden]) > :not(.contact-form__success-icon) {
+      animation: check-text var(--dur-3) var(--ease-out) 520ms backwards;
+    }
+  }
+
+  @keyframes check-draw {
+    from {
+      stroke-dashoffset: 1;
+    }
+  }
+
+  @keyframes check-text {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
   }
 
   .contact-form label {

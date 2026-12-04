@@ -458,9 +458,10 @@
 }
 
 .page-hero__title {
-  max-width: 980px;
+  /* Breite und Obergrenze so, dass jede Titelzeile ab 1024 px einzeilig bleibt. */
+  max-width: none;
   margin: 0;
-  font-size: clamp(3rem, 6.2vw, 5.25rem);
+  font-size: clamp(3rem, 6.4vw, 5.35rem);
   line-height: 1;
   letter-spacing: -0.036em;
   text-wrap: balance;
@@ -496,11 +497,10 @@
 }
 
 .page-hero__kicker {
-  color: var(--text-faint);
-  font-size: 0.8rem;
+  color: var(--text-soft);
+  font-size: 0.86rem;
   font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
 }
 
 @media (max-width: 860px) {
@@ -590,11 +590,7 @@
 }
 
 .section-cta h2 span {
-  background: var(--page-title-gradient);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  color: transparent;
+  color: var(--page-accent-a);
 }
 
 .section-cta > p {
@@ -792,11 +788,10 @@
 .case-page .case-eyebrow {
   display: block;
   margin-bottom: 14px;
-  color: var(--text-faint);
-  font-size: 0.78rem;
+  color: var(--text-soft);
+  font-size: 0.86rem;
   font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
 }
 
 .case-page .case-section-title {
@@ -1005,6 +1000,51 @@
 @media (max-width: 860px) {
   .open-cards {
     grid-template-columns: 1fr;
+  }
+}
+
+/* Grundsätze als Zeilen: grosse Überschrift links, Text rechts. */
+.open-cards--rows {
+  display: block;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.open-cards--rows .open-card {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  align-items: baseline;
+  column-gap: clamp(16px, 2vw, 28px);
+  padding: clamp(32px, 4vw, 52px) 0;
+  border: 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 0;
+  background: none;
+}
+
+.open-cards--rows .open-card::before {
+  display: none;
+}
+
+.open-cards--rows .open-card h3 {
+  grid-column: 1 / span 5;
+  margin: 0;
+  font-size: clamp(1.5rem, 2.6vw, 2.15rem);
+  line-height: 1.12;
+}
+
+.open-cards--rows .open-card p {
+  grid-column: 7 / span 5;
+  font-size: 1.06rem;
+}
+
+@media (max-width: 860px) {
+  .open-cards--rows .open-card {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 12px;
+  }
+
+  .open-cards--rows .open-card :is(h3, p) {
+    grid-column: 1;
   }
 }
 

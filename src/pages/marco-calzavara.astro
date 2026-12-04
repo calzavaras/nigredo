@@ -134,7 +134,7 @@ const schema = JSON.stringify({
         </figcaption>
       </figure>
 
-      <div class="about-profile__content fade-up delay-100">
+      <div class="about-profile__content fade-up" data-reveal="group">
         <blockquote class="about-profile__quote">
           Die stärksten Ideen sind selten sofort offensichtlich. Mich interessiert der Moment, in dem sie sichtbar werden.
         </blockquote>
@@ -188,7 +188,7 @@ const schema = JSON.stringify({
 
   <section class="home-section about-stats" aria-label="Kennzahlen">
     <div class="container">
-      <ul class="stat-row fade-up">
+      <ul class="stat-row fade-up" data-reveal="group">
         <li><strong>{leadershipYears}+</strong><span>Jahre Führungserfahrung</span></li>
         <li><strong>3×</strong><span>Unternehmen gegründet, aufgebaut und verkauft</span></li>
         <li><strong class="stat-row__words">Mehrere hundert</strong><span>spezialisierte KI-Agenten im Werkzeugkasten</span></li>
@@ -202,16 +202,16 @@ const schema = JSON.stringify({
       <div class="home-head fade-up" data-reveal="group">
         <h2 id="about-principles-title" class="home-head__title">Was meine Arbeit antreibt.</h2>
       </div>
-      <div class="open-cards">
-        <article class="open-card fade-up">
+      <div class="open-cards open-cards--rows fade-up" data-reveal="group">
+        <article class="open-card">
           <h3>Sehen, was noch verborgen ist.</h3>
           <p>Die entscheidende Idee liegt oft zwischen den offensichtlichen.</p>
         </article>
-        <article class="open-card fade-up delay-100">
+        <article class="open-card">
           <h3>Verbinden, was andere getrennt betrachten.</h3>
           <p>Mensch, Geschäft, Gestaltung und Technik ergeben gemeinsam ein anderes Bild.</p>
         </article>
-        <article class="open-card fade-up delay-200">
+        <article class="open-card">
           <h3>Aus Gedanken Wirklichkeit machen.</h3>
           <p>Eine Idee zeigt ihre Stärke erst, wenn sie eine Form bekommt.</p>
         </article>

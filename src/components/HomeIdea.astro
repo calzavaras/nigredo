@@ -78,10 +78,7 @@
 }
 
 .home-idea__title span {
-  background: var(--page-title-gradient);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: var(--page-accent-a);
 }
 
 .home-idea__lead {
@@ -114,11 +111,11 @@
   background: rgba(12, 12, 16, 0.86);
   border: 1px solid rgba(255, 255, 255, 0.12);
   box-shadow: 0 30px 80px -40px rgba(0, 0, 0, 0.9);
-  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+  transition: border-color var(--dur-2) ease;
 }
 
 .home-idea__field:focus-within {
-  border-color: oklch(68% 0.22 300 / 0.8);
+  border-color: color-mix(in oklab, var(--page-accent-a) 80%, transparent);
   box-shadow: 0 0 0 4px oklch(68% 0.22 300 / 0.16), 0 30px 80px -40px rgba(0, 0, 0, 0.9);
 }
 

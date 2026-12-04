@@ -56,10 +56,10 @@ if (pageNumber > 1) {
 
 <section class="home-section refs-list-section" aria-label="Projekte">
   <div class="container">
-    <div id="refs-grid" class={`work-grid${threeColumns ? ' work-grid--three' : ''}`}>
+    <div id="refs-grid" class={`work-grid${threeColumns ? ' work-grid--three' : ''} fade-up`} data-reveal="group">
       {cards.map(({ reference, lead }, index) => (
         <article
-          class={`work-card${lead ? ' work-card--lead' : ''} fade-up`}
+          class={`work-card${lead ? ' work-card--lead' : ''}`}
           style={`--card-accent: ${reference.accent};`}
         >
           <div class="work-card__visual">
