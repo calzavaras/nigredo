@@ -51,6 +51,28 @@ html.js-reveal .fade-up[data-reveal="group"]:not(.visible) > * {
   }
 }
 
+/* Abschnittstitel treten wie die Hero-Titel aus einer Maske hervor: Die Unterkante bleibt
+   stehen, der Titel steigt dahinter auf. transform und clip-path laufen gegengleich. */
+@media (prefers-reduced-motion: no-preference) {
+  html.js-reveal .fade-up[data-reveal="group"].visible > :is(.home-head__title, .home-idea__title, .section-cta h2) {
+    animation-name: reveal-title;
+    animation-duration: var(--dur-4);
+    animation-timing-function: var(--ease-expo);
+  }
+}
+
+@keyframes reveal-title {
+  from {
+    transform: translateY(100%);
+    clip-path: inset(-0.2em -0.1em 100% -0.1em);
+  }
+
+  to {
+    transform: none;
+    clip-path: inset(-0.2em -0.1em -0.3em -0.1em);
+  }
+}
+
 /* ---------- Hervortreten beim Laden (ohne JS, kein Flackern) ---------- */
 
 @media (prefers-reduced-motion: no-preference) {
@@ -392,7 +414,7 @@ html.js-reveal [data-sketch]:not(.is-drawn) > :not(.sketch) {
   grid-template-columns: repeat(12, minmax(0, 1fr));
   align-items: center;
   column-gap: clamp(16px, 2vw, 28px);
-  padding: clamp(64px, 8vw, 120px) 0;
+  padding: clamp(56px, 6.5vw, 96px) 0;
   border: 0;
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 0;
@@ -420,6 +442,24 @@ html.js-reveal [data-sketch]:not(.is-drawn) > :not(.sketch) {
 
 .work-grid--rows .work-card__title {
   font-size: clamp(1.6rem, 2.6vw, 2.2rem);
+}
+
+/* Jede zweite Zeile gespiegelt: Bild rechts, Text links. Die Lesereihenfolge im Markup bleibt. */
+@media (min-width: 861px) {
+  .work-grid--rows .work-card:nth-child(even) .work-card__visual {
+    grid-column: 6 / span 7;
+    grid-row: 1;
+  }
+
+  .work-grid--rows .work-card:nth-child(even) .work-card__body {
+    grid-column: 1 / span 4;
+    grid-row: 1;
+  }
+
+  .work-grid--rows .work-card:last-child {
+    border-bottom: 0;
+    padding-bottom: clamp(24px, 3vw, 48px);
+  }
 }
 
 .work-grid--rows .work-card__visual .referenz-visual__image {
@@ -545,4 +585,67 @@ html.js-reveal [data-sketch]:not(.is-drawn) > :not(.sketch) {
 
 .faq-article__nav a[aria-current="true"] {
   color: #fff;
+}
+
+/* ---------- Abschluss: aus dem Dunkel ins Spektrum ---------- */
+
+/* Das Leuchten der Abschlussbereiche hellt sich auf, während sie ins Bild kommen.
+   Beide Flächen tragen bereits transform: translateX(-50%), deshalb scale als Einzel-Eigenschaft. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .section-cta::before,
+    .home-idea__glow {
+      animation: glow-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 42%;
+    }
+  }
+}
+
+@keyframes glow-rise {
+  from {
+    opacity: 0.15;
+    scale: 0.78;
+  }
+}
+
+/* Spektrumlinie der Fusszeile: zeichnet sich bis zum Seitenende von links nach rechts. */
+.site-footer {
+  view-timeline: --site-footer block;
+}
+
+.footer-divider {
+  position: relative;
+}
+
+.footer-divider::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--page-title-gradient);
+  opacity: 0.7;
+  transform-origin: 0 50%;
+}
+
+/* Nur wo die Fusszeile sicher ganz ins Fenster passt, sonst bliebe die Linie unvollständig. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) and (min-width: 861px) and (min-height: 640px) {
+    .footer-divider::after {
+      animation: line-draw linear both;
+      animation-timeline: --site-footer;
+      animation-range: entry 35% entry 100%;
+    }
+
+    .footer-glow {
+      animation: glow-rise linear both;
+      animation-timeline: --site-footer;
+      animation-range: entry 20% entry 100%;
+    }
+  }
+}
+
+@keyframes line-draw {
+  from {
+    transform: scaleX(0);
+  }
 }
