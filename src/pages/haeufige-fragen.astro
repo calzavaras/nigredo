@@ -7,19 +7,19 @@ const pageUrl = 'https://www.nigredo.ch/haeufige-fragen/';
 const faqEntries = [
   {
     id: 'faq-cost',
-    question: 'Was kostet eine Website oder digitale Lösung?',
+    question: 'Was kostet eine professionelle Website?',
     answer: 'Eine kompakte Website beginnt meist im unteren vierstelligen Bereich. Entscheidend sind Inhalt, Gestaltung, Funktionen und die vorhandenen Grundlagen.',
     href: '/haeufige-fragen/was-kostet-eine-professionelle-website/'
   },
   {
     id: 'faq-timeline',
-    question: 'Wie schnell kann ein Projekt umgesetzt werden?',
+    question: 'Wie lange dauert die Erstellung einer Website?',
     answer: 'Eine kompakte Website kann innerhalb weniger Wochen entstehen, ein erster funktionierender Prototyp je nach Aufgabe schon nach wenigen Tagen.',
     href: '/haeufige-fragen/wie-lange-dauert-die-erstellung-einer-professionellen-website/'
   },
   {
     id: 'faq-maintenance',
-    question: 'Kann ich meine Website später selbst bearbeiten?',
+    question: 'Kann ich meine Website selbst bearbeiten und pflegen?',
     answer: 'Ja. Welche Inhalte du selbst verwalten kannst und ob dafür ein CMS nötig ist, richtet sich nach deinem Alltag.',
     href: '/haeufige-fragen/kann-ich-meine-professionelle-website-selbst-bearbeiten-und-pflegen/'
   },
@@ -37,7 +37,7 @@ const faqEntries = [
   },
   {
     id: 'faq-running-costs',
-    question: 'Was kostet eine Website nach dem Start?',
+    question: 'Was kostet der laufende Betrieb einer Website?',
     answer: 'Domain und Hosting bilden die Grundkosten. Je nach Technik kommen Wartung, externe Dienste oder redaktionelle Pflege hinzu.',
     href: '/haeufige-fragen/was-kostet-der-laufende-betrieb-einer-website/'
   },
@@ -61,7 +61,7 @@ const faqEntries = [
   },
   {
     id: 'faq-local',
-    question: 'Können meine Daten vollständig lokal bleiben?',
+    question: 'Kann eine Anwendung vollständig lokal betrieben werden?',
     answer: 'Ja, sofern Aufgabe und Funktionen dies zulassen. Dann bleiben Daten und Verarbeitung auf dem Gerät oder in der eigenen Infrastruktur.',
     href: '/haeufige-fragen/kann-eine-anwendung-vollstaendig-lokal-betrieben-werden/'
   },
@@ -94,30 +94,17 @@ const schema = JSON.stringify({
       "@type": ["CollectionPage", "WebPage"],
       "@id": `${pageUrl}#webpage`,
       "url": pageUrl,
-      "name": "Häufige Fragen zu Websites, Software und KI | Nigredo",
+      "name": "Häufige Fragen zu Website-Kosten, Dauer und KI | Nigredo",
       "description": "Ehrliche Antworten zu Kosten, Dauer, Pflege, Google, Datenschutz, KI, lokaler Verarbeitung und Eigentum an digitalen Projekten.",
       "isPartOf": { "@id": "https://www.nigredo.ch/#website" },
       "breadcrumb": { "@id": `${pageUrl}#breadcrumb` },
-      "mainEntity": { "@id": `${pageUrl}#faq` },
-      "hasPart": { "@id": `${pageUrl}#faqs` },
+      "mainEntity": { "@id": `${pageUrl}#faqs` },
       "about": { "@id": "https://www.nigredo.ch/#organization" },
       "inLanguage": "de-CH",
       "datePublished": "2026-05-16",
-      "dateModified": "2026-10-28T12:00:00+01:00",
+      "dateModified": "2026-12-04T12:00:00+01:00",
       "isAccessibleForFree": true,
       "significantLink": faqEntries.map((entry) => `https://www.nigredo.ch${entry.href}`)
-    },
-    {
-      "@type": "FAQPage",
-      "@id": `${pageUrl}#faq`,
-      "mainEntity": faqEntries.map((entry) => ({
-        "@type": "Question",
-        "name": entry.question,
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": entry.answer
-        }
-      }))
     },
     {
       "@type": "ItemList",
@@ -137,7 +124,7 @@ const schema = JSON.stringify({
 ---
 
 <Layout
-  title="Häufige Fragen zu Websites, Software und KI | Nigredo"
+  title="Häufige Fragen zu Website-Kosten, Dauer und KI | Nigredo"
   description="Ehrliche Antworten zu Kosten, Dauer, Pflege, Google, Datenschutz, KI, lokaler Verarbeitung und Eigentum an digitalen Projekten."
   canonical={pageUrl}
   ogTitle="Was du vor dem Start wissen willst | Nigredo"
@@ -154,7 +141,7 @@ const schema = JSON.stringify({
       ]} />
 
       <div class="faq-overview__intro fade-up" data-reveal="group">
-        <h1 id="faq-title">Was du vor dem Start wissen willst.<br><span class="gradient-text">Ehrlich beantwortet.</span></h1>
+        <h1 id="faq-title"><span class="hero-topic" data-reveal-load style="--d: 0ms">Häufige Fragen zu Website, Software und KI<span class="hero-topic__sep">: </span></span>Was du vor dem Start wissen willst.<br> <span class="gradient-text">Ehrlich beantwortet.</span></h1>
         <p>
           Antworten zu Kosten, Dauer, Pflege und Technik. Damit du weisst, was dich vor dem Projektstart erwartet.
         </p>

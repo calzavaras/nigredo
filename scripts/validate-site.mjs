@@ -344,6 +344,19 @@ async function validateHtml(html, relativePath) {
     addError(`${relativePath}: expected exactly one <h1>, found ${h1Count}`);
   }
 
+  // Überschriften müssen im Textmodell lesbar bleiben: kein <br> direkt vor Text oder <span>
+  // (sonst «Satz.Nächster Satz»), und der Cookie-Bereich trägt keine Überschriften.
+  for (const [, level, inner] of html.matchAll(/<(h[12])\b[^>]*>([\s\S]*?)<\/\1>/gi)) {
+    if (/<br\b[^>]*>(?=<span|[A-Za-zÄÖÜäöü])/i.test(inner)) {
+      addError(`${relativePath}: <${level}> joins lines without a space after <br>`);
+    }
+  }
+  for (const block of html.match(/<(section|dialog)\b[^>]*class="cookie-(banner|dialog)"[\s\S]*?<\/\1>/gi) ?? []) {
+    if (/<h[1-6]\b/i.test(block)) {
+      addError(`${relativePath}: cookie banner or dialog must not contain headings`);
+    }
+  }
+
   const visibleText = stripTags(
     html
       .replace(/<script\b[\s\S]*?<\/script>/gi, ' ')

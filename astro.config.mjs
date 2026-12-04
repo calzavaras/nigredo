@@ -26,15 +26,15 @@ export default defineConfig({
         }
         else if (url === 'https://www.nigredo.ch/referenzen/portpane/') {
           item.priority = 0.65;
-          item.lastmod = new Date('2026-09-12');
+          item.lastmod = new Date('2026-12-04');
         }
         else if (url === 'https://www.nigredo.ch/referenzen/simona-mueller/') {
           item.priority = 0.65;
-          item.lastmod = new Date('2026-09-09');
+          item.lastmod = new Date('2026-12-04');
         }
         else if (url === 'https://www.nigredo.ch/referenzen/mentra/') {
           item.priority = 0.65;
-          item.lastmod = new Date('2026-07-31');
+          item.lastmod = new Date('2026-12-04');
         }
         else if (url === 'https://www.nigredo.ch/referenzen/seite/2/') {
           item.priority = 0.45;
@@ -46,31 +46,31 @@ export default defineConfig({
         }
         else if (url === 'https://www.nigredo.ch/referenzen/ki-voice-agent/') {
           item.priority = 0.65;
-          item.lastmod = new Date('2026-07-31');
+          item.lastmod = new Date('2026-12-04');
         }
         else if (url === 'https://www.nigredo.ch/referenzen/dashboard-kantonsverwaltung/') {
           item.priority = 0.65;
-          item.lastmod = new Date('2026-07-31');
+          item.lastmod = new Date('2026-12-04');
         }
         else if (url === 'https://www.nigredo.ch/referenzen/therapie-ost/') {
           item.priority = 0.65;
-          item.lastmod = new Date('2026-07-31');
+          item.lastmod = new Date('2026-12-04');
         }
         else if (url === 'https://www.nigredo.ch/referenzen/happypath/') {
           item.priority = 0.65;
-          item.lastmod = new Date('2026-07-31');
+          item.lastmod = new Date('2026-12-04');
         }
         else if (url === 'https://www.nigredo.ch/referenzen/plan-h/') {
           item.priority = 0.65;
-          item.lastmod = new Date('2026-07-31');
+          item.lastmod = new Date('2026-12-04');
         }
         else if (url === 'https://www.nigredo.ch/referenzen/thinktank/') {
           item.priority = 0.65;
-          item.lastmod = new Date('2026-07-31');
+          item.lastmod = new Date('2026-12-04');
         }
         else if (url === 'https://www.nigredo.ch/marco-calzavara/') {
           item.priority = 0.95;
-          item.lastmod = new Date('2026-10-28');
+          item.lastmod = new Date('2026-12-04');
         }
         else if (url === 'https://www.nigredo.ch/kontakt/') {
           item.priority = 0.93;
@@ -78,19 +78,19 @@ export default defineConfig({
         }
         else if (url === 'https://www.nigredo.ch/haeufige-fragen/') {
           item.priority = 0.62;
-          item.lastmod = new Date('2026-10-28');
+          item.lastmod = new Date('2026-12-04');
         }
         else if (url === 'https://www.nigredo.ch/haeufige-fragen/was-kostet-eine-professionelle-website/') {
           item.priority = 0.55;
-          item.lastmod = new Date('2026-07-31');
+          item.lastmod = new Date('2026-12-04');
         }
         else if (url === 'https://www.nigredo.ch/haeufige-fragen/wie-lange-dauert-die-erstellung-einer-professionellen-website/') {
           item.priority = 0.55;
-          item.lastmod = new Date('2026-07-31');
+          item.lastmod = new Date('2026-12-04');
         }
         else if (url === 'https://www.nigredo.ch/haeufige-fragen/kann-ich-meine-professionelle-website-selbst-bearbeiten-und-pflegen/') {
           item.priority = 0.55;
-          item.lastmod = new Date('2026-07-31');
+          item.lastmod = new Date('2026-12-04');
         }
         else if (url === 'https://www.nigredo.ch/haeufige-fragen/brauche-ich-eine-individuelle-website-oder-reicht-ein-baukasten/') {
           item.priority = 0.55;
@@ -102,7 +102,7 @@ export default defineConfig({
         }
         else if (url === 'https://www.nigredo.ch/haeufige-fragen/was-kostet-der-laufende-betrieb-einer-website/') {
           item.priority = 0.55;
-          item.lastmod = new Date('2026-07-31');
+          item.lastmod = new Date('2026-12-04');
         }
         else if (url === 'https://www.nigredo.ch/haeufige-fragen/was-muss-meine-website-beim-datenschutz-beachten/') {
           item.priority = 0.55;
@@ -110,13 +110,16 @@ export default defineConfig({
         }
         else if ([
           'https://www.nigredo.ch/haeufige-fragen/arbeitest-du-allein/',
-          'https://www.nigredo.ch/haeufige-fragen/kann-eine-anwendung-vollstaendig-lokal-betrieben-werden/',
           'https://www.nigredo.ch/haeufige-fragen/muss-meine-idee-bereits-ausgearbeitet-sein/',
           'https://www.nigredo.ch/haeufige-fragen/was-bedeuten-mehrere-hundert-ki-agenten/',
           'https://www.nigredo.ch/haeufige-fragen/wem-gehoeren-code-daten-und-zugaenge/',
         ].includes(url)) {
           item.priority = 0.55;
           item.lastmod = new Date('2026-07-31');
+        }
+        else if (url === 'https://www.nigredo.ch/haeufige-fragen/kann-eine-anwendung-vollstaendig-lokal-betrieben-werden/') {
+          item.priority = 0.55;
+          item.lastmod = new Date('2026-12-04');
         }
         else if (url === 'https://www.nigredo.ch/impressum/' || url === 'https://www.nigredo.ch/datenschutz/') {
           item.priority = 0.3;

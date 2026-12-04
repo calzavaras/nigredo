@@ -23,6 +23,8 @@ interface Props {
   sections: Section[];
   relatedQuestions: RelatedQuestion[];
   contactLabel: string;
+  datePublished?: string;
+  dateModified?: string;
 }
 
 const {
@@ -34,6 +36,8 @@ const {
   sections,
   relatedQuestions,
   contactLabel,
+  datePublished = '2026-07-30',
+  dateModified = '2026-07-31T12:00:00+02:00',
 } = Astro.props;
 
 const schema = JSON.stringify({
@@ -73,8 +77,8 @@ const schema = JSON.stringify({
       mainEntity: { '@id': `${pageUrl}#faq` },
       about: { '@id': 'https://www.nigredo.ch/#organization' },
       inLanguage: 'de-CH',
-      datePublished: '2026-07-30',
-      dateModified: '2026-07-31T12:00:00+02:00',
+      datePublished,
+      dateModified,
       isAccessibleForFree: true,
     },
   ],

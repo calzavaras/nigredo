@@ -163,7 +163,7 @@ const siteIdentitySchema = JSON.stringify({
           "addressCountry": "CH"
         }
       },
-      "knowsAbout": ["Webdesign", "Softwareentwicklung", "Künstliche Intelligenz", "Branding", "User Experience Design", "Automatisierung"],
+      "knowsAbout": ["Webdesign", "Webentwicklung", "Softwareentwicklung", "Künstliche Intelligenz", "KI für KMU", "Lokale KI", "Branding", "User Experience Design", "Automatisierung"],
       "numberOfEmployees": { "@type": "QuantitativeValue", "value": 1 },
       "areaServed": [
         { "@type": "Country", "name": "Schweiz" },
@@ -195,6 +195,13 @@ const siteIdentitySchema = JSON.stringify({
             "itemOffered": { "@type": "Service", "@id": "https://www.nigredo.ch/digitale-loesungen/#content", "name": "Marke, Inhalt und Struktur", "url": "https://www.nigredo.ch/digitale-loesungen/" }
           }
         ]
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "Projektanfragen",
+        "url": "https://www.nigredo.ch/kontakt/",
+        "availableLanguage": ["de"],
+        "areaServed": "CH"
       },
       "sameAs": [
         "https://ch.linkedin.com/in/calzavara-marco",

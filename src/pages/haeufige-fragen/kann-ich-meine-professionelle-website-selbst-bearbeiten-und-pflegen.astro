@@ -3,7 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import Breadcrumb from '../../components/Breadcrumb.astro';
 
 const pageUrl = 'https://www.nigredo.ch/haeufige-fragen/kann-ich-meine-professionelle-website-selbst-bearbeiten-und-pflegen/';
-const question = 'Kann ich meine Website später selbst bearbeiten?';
+const question = 'Kann ich meine Website selbst bearbeiten und pflegen?';
 const answer = 'Ja. Texte, Bilder, Teamprofile, Referenzen oder andere Inhalte lassen sich auf Wunsch selbst verwalten. Ich richte dafür eine Lösung ein, die zur tatsächlichen Nutzung passt. Ein umfangreiches Verwaltungssystem ist nicht automatisch besser: Manchmal genügt eine einfache Pflege, manchmal braucht es ein richtiges Backend.';
 
 const schema = JSON.stringify({
@@ -36,7 +36,7 @@ const schema = JSON.stringify({
       "@type": "WebPage",
       "@id": `${pageUrl}#webpage`,
       "url": pageUrl,
-      "name": "Kann ich meine Website später selbst bearbeiten? | Nigredo",
+      "name": "Website selbst bearbeiten und pflegen | Nigredo",
       "description": "Welche Inhalte du selbst pflegen kannst, wann ein CMS sinnvoll ist und wie Nigredo eine verständliche Übergabe mit eindeutigen Zuständigkeiten gestaltet.",
       "isPartOf": { "@id": "https://www.nigredo.ch/#website" },
       "breadcrumb": { "@id": `${pageUrl}#breadcrumb` },
@@ -44,7 +44,7 @@ const schema = JSON.stringify({
       "about": { "@id": "https://www.nigredo.ch/#organization" },
       "inLanguage": "de-CH",
       "datePublished": "2026-05-18",
-      "dateModified": "2026-07-31T12:00:00+02:00",
+      "dateModified": "2026-12-04T12:00:00+01:00",
       "isAccessibleForFree": true
     }
   ]
@@ -52,12 +52,12 @@ const schema = JSON.stringify({
 ---
 
 <Layout
-  title="Kann ich meine Website später selbst bearbeiten? | Nigredo"
+  title="Website selbst bearbeiten und pflegen | Nigredo"
   description="Welche Inhalte du selbst pflegen kannst, wann ein CMS sinnvoll ist und wie Nigredo eine verständliche Übergabe mit eindeutigen Zuständigkeiten gestaltet."
   canonical={pageUrl}
-  ogTitle="Kann ich meine Website später selbst bearbeiten? | Nigredo"
+  ogTitle="Website selbst bearbeiten und pflegen | Nigredo"
   ogDescription="Wann ein CMS sinnvoll ist, welche Inhalte sich selbst pflegen lassen und wie viel Eigenständigkeit nach dem Launch realistisch bleibt."
-  twitterTitle="Kann ich meine Website später selbst bearbeiten? | Nigredo"
+  twitterTitle="Website selbst bearbeiten und pflegen | Nigredo"
   twitterDescription="Wann eine Website selbst gepflegt werden kann und ob ein CMS wirklich nötig ist."
   schema={schema}
 >
@@ -112,11 +112,11 @@ const schema = JSON.stringify({
           <h2 id="related-faqs-title">Verwandte Fragen</h2>
           <div class="related-faqs__grid">
             <a href="/haeufige-fragen/was-kostet-eine-professionelle-website/">
-              <strong>Was kostet eine Website oder digitale Lösung?</strong>
+              <strong>Was kostet eine professionelle Website?</strong>
               <span>Welche Faktoren den Preis beeinflussen und wie Zusatzaufwand sauber eingeordnet wird.</span>
             </a>
             <a href="/haeufige-fragen/was-kostet-der-laufende-betrieb-einer-website/">
-              <strong>Was kostet eine Website nach dem Start?</strong>
+              <strong>Was kostet der laufende Betrieb einer Website?</strong>
               <span>Welche laufenden Kosten nach dem Launch entstehen, von Hosting bis Wartung.</span>
             </a>
             <a href="/haeufige-fragen/brauche-ich-eine-individuelle-website-oder-reicht-ein-baukasten/">

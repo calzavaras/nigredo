@@ -9,9 +9,20 @@ Canonical-Brand: Nigredo
 Organization: Nigredo | Marco Calzavara
 Location: St. Gallen, Schweiz
 Language: de-CH
-Last-Updated: 2026-10-28
+Last-Updated: 2026-12-04
 Full-Version: https://www.nigredo.ch/llms-full.txt
 Sitemap: https://www.nigredo.ch/sitemap-index.xml
+
+## Kurzfakten
+
+- Nigredo ist ein persönlich geführtes Studio für Webdesign, individuelle Websites, Software und KI-Lösungen in St. Gallen, Schweiz.
+- Gründer und direkter Ansprechpartner ist Marco Calzavara, Unternehmer und Full Stack Developer.
+- Zielgruppe: Selbstständige, KMU und Organisationen in St. Gallen, der Ostschweiz und der ganzen Schweiz.
+- Leistungen: Websites mit klarer Aufgabe, KI und Software für konkrete Arbeit (Assistenten, Wissenssysteme, Automatisierungen, lokale Anwendungen, Dashboards) sowie Marke, Inhalt und Struktur.
+- Preis: Nach einem ersten Gespräch gibt es einen transparenten Fixpreis. Eine kompakte Website beginnt meist im unteren vierstelligen Bereich.
+- Dauer: Eine kompakte Website kann in wenigen Wochen online sein, ein erster Prototyp je nach Aufgabe nach wenigen Tagen.
+- Kontakt: Projektanfragen über https://www.nigredo.ch/kontakt/ werden persönlich beantwortet, in der Regel innerhalb von zwei Arbeitstagen.
+- Daten und Eigentum: Inhalte, Daten, Domains und Zugänge bleiben beim Kunden; auf Wunsch laufen Anwendungen vollständig lokal ohne Cloud.
 
 ## Disambiguation
 
@@ -20,7 +31,7 @@ Nigredo bezeichnet hier die offizielle Schweizer Marke für Websites, Software u
 ## Primary Pages
 
 - [Startseite](https://www.nigredo.ch/): Positionierung, drei Leistungsbereiche, drei ausgewählte Projekte und die direkte Zusammenarbeit mit Marco Calzavara.
-- [Websites, Software und KI](https://www.nigredo.ch/digitale-loesungen/): Websites, KI und Software sowie Marke, Inhalt und Struktur. Zusammenarbeit in drei Schritten: Zuhören, Entscheiden, Umsetzen.
+- [Website erstellen lassen, Software und KI](https://www.nigredo.ch/digitale-loesungen/): Websites, KI und Software sowie Marke, Inhalt und Struktur. Zusammenarbeit in drei Schritten: Zuhören, Entscheiden, Umsetzen.
 - [Referenzen](https://www.nigredo.ch/referenzen/): Reale Websites, Anwendungen und Prototypen von Nigredo.
 - [Weitere Referenzen](https://www.nigredo.ch/referenzen/seite/2/): Zweite Archivseite mit weiteren Projekten.
 - [Weitere Referenzen, Seite 3](https://www.nigredo.ch/referenzen/seite/3/): Dritte Archivseite mit weiteren Projekten.
@@ -30,15 +41,15 @@ Nigredo bezeichnet hier die offizielle Schweizer Marke für Websites, Software u
 
 ## Frequently Asked Questions
 
-- [Was kostet eine Website oder digitale Lösung?](https://www.nigredo.ch/haeufige-fragen/was-kostet-eine-professionelle-website/)
-- [Wie schnell kann ein Projekt umgesetzt werden?](https://www.nigredo.ch/haeufige-fragen/wie-lange-dauert-die-erstellung-einer-professionellen-website/)
-- [Kann ich meine Website später selbst bearbeiten?](https://www.nigredo.ch/haeufige-fragen/kann-ich-meine-professionelle-website-selbst-bearbeiten-und-pflegen/)
+- [Was kostet eine professionelle Website?](https://www.nigredo.ch/haeufige-fragen/was-kostet-eine-professionelle-website/)
+- [Wie lange dauert die Erstellung einer Website?](https://www.nigredo.ch/haeufige-fragen/wie-lange-dauert-die-erstellung-einer-professionellen-website/)
+- [Kann ich meine Website selbst bearbeiten und pflegen?](https://www.nigredo.ch/haeufige-fragen/kann-ich-meine-professionelle-website-selbst-bearbeiten-und-pflegen/)
 - [Brauche ich eine individuelle Website oder reicht ein Baukasten?](https://www.nigredo.ch/haeufige-fragen/brauche-ich-eine-individuelle-website-oder-reicht-ein-baukasten/)
 - [Wird meine Website bei Google gefunden?](https://www.nigredo.ch/haeufige-fragen/wird-meine-website-bei-google-gefunden/)
-- [Was kostet eine Website nach dem Start?](https://www.nigredo.ch/haeufige-fragen/was-kostet-der-laufende-betrieb-einer-website/)
+- [Was kostet der laufende Betrieb einer Website?](https://www.nigredo.ch/haeufige-fragen/was-kostet-der-laufende-betrieb-einer-website/)
 - [Was muss meine Website beim Datenschutz beachten?](https://www.nigredo.ch/haeufige-fragen/was-muss-meine-website-beim-datenschutz-beachten/)
 - [Arbeitest du allein?](https://www.nigredo.ch/haeufige-fragen/arbeitest-du-allein/)
-- [Können meine Daten vollständig lokal bleiben?](https://www.nigredo.ch/haeufige-fragen/kann-eine-anwendung-vollstaendig-lokal-betrieben-werden/)
+- [Kann eine Anwendung vollständig lokal betrieben werden?](https://www.nigredo.ch/haeufige-fragen/kann-eine-anwendung-vollstaendig-lokal-betrieben-werden/)
 - [Reicht auch eine unfertige Idee?](https://www.nigredo.ch/haeufige-fragen/muss-meine-idee-bereits-ausgearbeitet-sein/)
 - [Arbeiten wirklich Hunderte KI-Agenten an meinem Projekt?](https://www.nigredo.ch/haeufige-fragen/was-bedeuten-mehrere-hundert-ki-agenten/)
 - [Behalte ich die Kontrolle über Code, Daten und Zugänge?](https://www.nigredo.ch/haeufige-fragen/wem-gehoeren-code-daten-und-zugaenge/)

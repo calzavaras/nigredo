@@ -40,6 +40,13 @@ Diese Regeln sichern die technische Qualität der Website ab, ohne das sichtbare
   offene Karten (`.open-card`) und der Abschluss (`.section-cta`) kommen zentral aus
   `src/styles/stil-2026.css`. Neue Seiten nutzen diese Bausteine statt eigener Varianten.
 - Dekorative Grafiken mit Fantasie-Inhalt tragen `aria-hidden` und `data-nosnippet`.
+- Jede H1 einer Haupt- oder Detailseite beginnt mit einer sichtbaren Themenzeile
+  (`<span class="hero-topic">Suchbegriff<span class="hero-topic__sep">: </span></span>`), danach
+  folgt der Slogan. Die Themenzeile trägt den Suchbegriff der Seite, keine `reveal-line` und keine
+  Verlaufsklasse. Title, Themenzeile und `WebPage.name` gehören zusammen.
+- Umbrüche in Überschriften immer als `<br> <span>` (mit Leerzeichen), sonst kleben die Sätze im
+  Textmodell zusammen. Der Cookie-Bereich enthält keine Überschriften. Beides prüft der Validator.
+- Keyword-Karte, Title- und Description-Regeln: `docs/seo-geo-plan.md`.
 
 ## Bei Änderungen
 

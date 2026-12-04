@@ -9,7 +9,7 @@ Kanonischer Markenname: Nigredo
 Kanonische URL: https://www.nigredo.ch/
 Registrierte Domain: nigredo.ch
 Sprache: de-CH
-Letzte Aktualisierung: 2026-10-28
+Letzte Aktualisierung: 2026-12-04
 Organisation: Nigredo | Marco Calzavara
 Standort: Wildeggstrasse 37, 9000 St. Gallen, Schweiz
 
@@ -26,9 +26,9 @@ Die Zusammenarbeit ist direkt, persönlich und verbindlich. Ziel, Umfang, Priori
 ## Startseite
 
 URL: https://www.nigredo.ch/
-Title: Nigredo St. Gallen | Websites, KI und digitale Produkte
-Description: Nigredo entwickelt individuelle Websites, Software und digitale Produkte mit KI. Persönlich geführt von Marco Calzavara in St. Gallen.
-H1: Ich arbeite weiter, wo andere aufhören.
+Title: Webdesign St. Gallen: Websites, Software, KI | Nigredo
+Description: Webdesign, Software und KI aus St. Gallen: individuelle Websites und digitale Werkzeuge für KMU, persönlich umgesetzt von Marco Calzavara.
+H1: Webdesign, Software und KI aus St. Gallen: Ich arbeite weiter, wo andere aufhören.
 
 Nigredo entwickelt individuelle Websites, KI-Lösungen und digitale Werkzeuge für Selbstständige, KMU und Organisationen. Marco Calzavara begleitet die Projekte von der ersten Idee bis zur Umsetzung direkt und zieht bei Bedarf sein Fachnetzwerk hinzu.
 
@@ -53,9 +53,9 @@ Der nächste Schritt: Ein Satz, eine Skizze oder ein umständlicher Ablauf genü
 ## Websites, Software und KI
 
 URL: https://www.nigredo.ch/digitale-loesungen/
-Title: Websites, Software und KI | Nigredo St. Gallen
-Description: Individuelle Websites, Software und KI-Lösungen für Selbstständige, KMU und Organisationen. Persönlich konzipiert, zum Fixpreis umgesetzt in St. Gallen.
-H1: Was digital noch fehlt, entwickle ich.
+Title: Website erstellen lassen, Software und KI | Nigredo
+Description: Website erstellen lassen, Software und KI-Lösungen für KMU in St. Gallen: persönlich konzipiert, zum Fixpreis umgesetzt und sauber übergeben.
+H1: Website erstellen lassen, Software und KI für KMU: Was digital noch fehlt, entwickle ich.
 
 Nigredo entwickelt Websites, Software und digitale Werkzeuge für Aufgaben, die Standardprodukte nicht überzeugend lösen. KI eröffnet Varianten und verkürzt Wege. Die Entscheidungen trifft Marco Calzavara.
 
@@ -74,23 +74,23 @@ Zusammenarbeit, vom Gedanken zum Produkt:
 ## Häufige Fragen
 
 URL: https://www.nigredo.ch/haeufige-fragen/
-Title: Häufige Fragen zu Websites, Software und KI | Nigredo
+Title: Häufige Fragen zu Website-Kosten, Dauer und KI | Nigredo
 Description: Ehrliche Antworten zu Kosten, Dauer, Pflege, Google, Datenschutz, KI, lokaler Verarbeitung und Eigentum an digitalen Projekten.
-H1: Was du vor dem Start wissen willst. Ehrlich beantwortet.
+H1: Häufige Fragen zu Website, Software und KI: Was du vor dem Start wissen willst. Ehrlich beantwortet.
 
-### Was kostet eine Website oder digitale Lösung?
+### Was kostet eine professionelle Website?
 
 URL: https://www.nigredo.ch/haeufige-fragen/was-kostet-eine-professionelle-website/
 
 Der Preis folgt der Aufgabe. Eine kompakte Website beginnt meist im unteren vierstelligen Bereich. Konzept, Texte, individuelle Gestaltung, besondere Funktionen und Suchmaschinenoptimierung beeinflussen den Aufwand. Nigredo klärt Ziel und Umfang und bietet anschliessend einen transparenten Fixpreis an.
 
-### Wie schnell kann ein Projekt umgesetzt werden?
+### Wie lange dauert die Erstellung einer Website?
 
 URL: https://www.nigredo.ch/haeufige-fragen/wie-lange-dauert-die-erstellung-einer-professionellen-website/
 
 Eine kompakte Website kann in wenigen Wochen online sein. Vorhandene Inhalte, kurze Entscheidungswege und eindeutige Zuständigkeiten beschleunigen die Arbeit. Offene Anforderungen, verstreutes Feedback und fehlendes Material verlängern sie. Der realistische Termin wird vor dem Start vereinbart.
 
-### Kann ich meine Website später selbst bearbeiten?
+### Kann ich meine Website selbst bearbeiten und pflegen?
 
 URL: https://www.nigredo.ch/haeufige-fragen/kann-ich-meine-professionelle-website-selbst-bearbeiten-und-pflegen/
 
@@ -108,7 +108,7 @@ URL: https://www.nigredo.ch/haeufige-fragen/wird-meine-website-bei-google-gefund
 
 Eine Website wird nicht allein durch ihren Start sichtbar. Suchmaschinen müssen sie technisch erfassen, inhaltlich verstehen und für konkrete Suchanfragen als relevant einstufen können. Nigredo plant Struktur, Seitentitel, Inhalte, Ladezeit, mobile Darstellung, interne Links und strukturierte Daten von Anfang an mit. Bestimmte Platzierungen können nicht garantiert werden.
 
-### Was kostet eine Website nach dem Start?
+### Was kostet der laufende Betrieb einer Website?
 
 URL: https://www.nigredo.ch/haeufige-fragen/was-kostet-der-laufende-betrieb-einer-website/
 
@@ -126,7 +126,7 @@ URL: https://www.nigredo.ch/haeufige-fragen/arbeitest-du-allein/
 
 Marco Calzavara bleibt vom ersten Gespräch bis zur Übergabe der direkte Ansprechpartner. Er konzipiert, entscheidet, koordiniert und verantwortet das Ergebnis. Bei besonderen Anforderungen kommen gezielt Fachleute aus seinem Netzwerk hinzu.
 
-### Können meine Daten vollständig lokal bleiben?
+### Kann eine Anwendung vollständig lokal betrieben werden?
 
 URL: https://www.nigredo.ch/haeufige-fragen/kann-eine-anwendung-vollstaendig-lokal-betrieben-werden/
 
@@ -249,7 +249,7 @@ Das Dashboard verarbeitet sensible Personaldaten vollständig im Browser. Excel-
 URL: https://www.nigredo.ch/marco-calzavara/
 Title: Marco Calzavara | Unternehmer und Gründer von Nigredo
 Description: Marco Calzavara ist Unternehmer, Gründer von Nigredo und Full Stack Developer in St. Gallen. Er verbindet Führung, Gestaltung, Softwareentwicklung und KI.
-H1: Ein Mensch. 1001 Ideen.
+H1: Marco Calzavara, Gründer von Nigredo: Ein Mensch. 1001 Ideen.
 
 Marco Calzavara ist Unternehmer, Full Stack Developer, Gründer und direkter Ansprechpartner von Nigredo. Seit 2009 arbeitet er bei der IV-Stelle und seit 2011 in einer Führungsfunktion. Heute leitet er ein Expertenteam und entwickelt eine Abteilung fachlich und organisatorisch weiter.
 
@@ -276,9 +276,9 @@ Externe Profile:
 ## Kontakt
 
 URL: https://www.nigredo.ch/kontakt/
-Title: Kontakt: Projekt besprechen | Nigredo St. Gallen
-Description: Besprich deine Website, Software oder digitale Aufgabe direkt mit Marco Calzavara. Auch ein erster Gedanke oder eine offene Frage genügen.
-H1: Bring mir die Idee. Sie darf noch Ecken haben.
+Title: Kontakt: Projekt anfragen und Offerte erhalten | Nigredo
+Description: Website, Software oder KI-Idee in St. Gallen anfragen: Marco Calzavara antwortet persönlich innert zwei Arbeitstagen, auf Wunsch mit Offerte.
+H1: Projekt anfragen und Offerte erhalten: Bring mir die Idee. Sie darf noch Ecken haben.
 
 Ein konkreter Auftrag, ein unfertiger Gedanke oder ein Ablauf, der unnötig Nerven kostet, sind geeignete Ausgangspunkte. Marco Calzavara prüft die Anfrage persönlich und antwortet mit einer ehrlichen ersten Einschätzung, in der Regel innerhalb von zwei Arbeitstagen.
 

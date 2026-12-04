@@ -20,7 +20,7 @@ const schema = JSON.stringify({
       "@type": "WebPage",
       "@id": "https://www.nigredo.ch/#webpage",
       "url": "https://www.nigredo.ch/",
-      "name": "Nigredo St. Gallen | Websites, KI und digitale Produkte",
+      "name": "Webdesign St. Gallen: Websites, Software, KI | Nigredo",
       "alternateName": ["Nigredo", "Nigredo.ch", "nigredo.ch", "Nigredo St. Gallen", "Nigredo Schweiz"],
       "isPartOf": { "@id": "https://www.nigredo.ch/#website" },
       "about": { "@id": "https://www.nigredo.ch/#organization" },
@@ -34,7 +34,7 @@ const schema = JSON.stringify({
         "https://www.nigredo.ch/kontakt/",
         "https://www.nigredo.ch/haeufige-fragen/"
       ],
-      "description": "Nigredo entwickelt individuelle Websites, Software und digitale Produkte mit KI. Persönlich geführt von Marco Calzavara in St. Gallen.",
+      "description": "Webdesign, Software und KI aus St. Gallen: individuelle Websites und digitale Werkzeuge für KMU, persönlich umgesetzt von Marco Calzavara.",
       "datePublished": "2025-06-01",
       "dateModified": "2026-12-04T12:00:00+01:00",
       "inLanguage": "de-CH"
@@ -53,14 +53,14 @@ const services = [
   {
     visual: 'ki' as const,
     label: 'KI und Software',
-    title: 'Werkzeuge für konkrete Arbeit.',
+    title: 'KI und Software für konkrete Arbeit.',
     text: 'Etwa ein Dashboard, das sensible Daten lokal auswertet, oder ein KI-Wissenssystem, das jede Antwort mit ihrer Quelle belegt.',
     href: '/digitale-loesungen/#ki-und-software',
   },
   {
     visual: 'brand' as const,
     label: 'Marke, Inhalt und Struktur',
-    title: 'Ein Auftritt mit eigener Stimme.',
+    title: 'Marke und Inhalt mit eigener Stimme.',
     text: 'Name, Text, Gestaltung und Aufbau zeigen auf den ersten Blick, wofür dein Angebot steht und für wen es gedacht ist.',
     href: '/digitale-loesungen/#marke-und-inhalt',
   },
@@ -68,8 +68,8 @@ const services = [
 ---
 
 <Layout
-  title="Nigredo St. Gallen | Websites, KI und digitale Produkte"
-  description="Nigredo entwickelt individuelle Websites, Software und digitale Produkte mit KI. Persönlich geführt von Marco Calzavara in St. Gallen."
+  title="Webdesign St. Gallen: Websites, Software, KI | Nigredo"
+  description="Webdesign, Software und KI aus St. Gallen: individuelle Websites und digitale Werkzeuge für KMU, persönlich umgesetzt von Marco Calzavara."
   canonical="https://www.nigredo.ch/"
   ogTitle="Ich arbeite weiter, wo andere aufhören."
   ogDescription="Aus Ideen werden Websites, Software, Marken und digitale Produkte mit KI. Persönlich geführt und präzise umgesetzt in St. Gallen."
@@ -77,20 +77,20 @@ const services = [
   ogImageWidth="1440"
   ogImageHeight="960"
   ogImageAlt="Skizzenhafte digitale Oberfläche mit violett-blauer Gestaltung und typografischem Entwurf"
-  twitterTitle="Nigredo | Websites, KI und digitale Produkte"
+  twitterTitle="Webdesign St. Gallen: Websites, Software, KI | Nigredo"
   twitterDescription="Individuelle Websites, Software und digitale Produkte mit KI, persönlich entwickelt in St. Gallen."
   schema={schema}
 >
   <section class="home-hero" aria-labelledby="hero-title">
     <div class="container home-shell home-hero__inner">
-      <p class="home-hero__intro" data-reveal-load style="--d: 250ms">Digitale Produkte aus St. Gallen</p>
       <h1 id="hero-title" class="home-hero__title">
+        <span class="hero-topic home-hero__intro" data-reveal-load style="--d: 250ms">Webdesign, Software und KI aus St. Gallen<span class="hero-topic__sep">: </span></span>
         <span class="reveal-line"><span class="reveal-line__in">Ich arbeite weiter,</span></span><br>
         <span class="reveal-line"><span class="reveal-line__in home-gradient-text" style="--d: 110ms">wo andere aufhören.</span></span>
       </h1>
       <div class="home-hero__row">
         <p class="home-hero__lead" data-reveal-load style="--d: 350ms">
-          Ich entwickle individuelle Websites, KI-Lösungen und digitale Werkzeuge für Selbstständige, KMU und Organisationen. Von der ersten Idee bis zur Umsetzung arbeitest du direkt mit mir.
+          Ich entwickle individuelles Webdesign, Websites, KI-Lösungen und digitale Werkzeuge für Selbstständige, KMU und Organisationen. Von der ersten Idee bis zur Umsetzung arbeitest du direkt mit mir.
         </p>
         <div class="home-actions" data-reveal-load style="--d: 450ms">
           <a href="/kontakt/" class="btn btn-primary">Vorhaben besprechen</a>
@@ -106,7 +106,7 @@ const services = [
   <section class="home-section home-work" aria-labelledby="work-title">
     <div class="container home-shell">
       <div class="home-head fade-up" data-reveal="group">
-        <h2 id="work-title" class="home-head__title">Drei Projekte.<br><span>Keine Trockenübung.</span></h2>
+        <h2 id="work-title" class="home-head__title">Ausgewählte Referenzen.<br> <span>Keine Trockenübung.</span></h2>
         <div class="home-head__side">
           <p class="home-head__lead">Von der nativen macOS-App bis zur Praxiswebsite mit Online-Terminbuchung: Jede dieser Arbeiten löst eine andere, konkrete Aufgabe.</p>
           <a href="/referenzen/" class="section-link">Alle Referenzen <span aria-hidden="true">→</span></a>
@@ -150,7 +150,7 @@ const services = [
   <section class="home-section home-services" aria-labelledby="services-title">
     <div class="container home-shell">
       <div class="home-head fade-up" data-reveal="group">
-        <h2 id="services-title" class="home-head__title">Was ich möglich mache.</h2>
+        <h2 id="services-title" class="home-head__title">Websites, Software und KI.<br> <span>Was ich möglich mache.</span></h2>
         <div class="home-head__side">
           <p class="home-head__lead">Drei Bereiche, ein Ansprechpartner. Technik, Inhalt und Gestaltung entstehen aus einer Hand und greifen deshalb ineinander.</p>
         </div>
@@ -193,7 +193,7 @@ const services = [
         <figcaption>Marco Calzavara · Nigredo, St. Gallen</figcaption>
       </figure>
       <div class="about-split__content fade-up" data-reveal="group">
-        <h2 id="about-title" class="home-head__title">Direkt mit mir.<br><span>Von der Idee bis zur Umsetzung.</span></h2>
+        <h2 id="about-title" class="home-head__title">Direkt mit mir.<br> <span>Von der Idee bis zur Umsetzung.</span></h2>
         <ol class="about-steps">
           <li><span class="about-steps__label">Zuhören</span><p>Du erzählst, was du erreichen willst. Ich frage nach, bis das Ziel klar ist.</p></li>
           <li><span class="about-steps__label">Klären</span><p>Du erhältst einen Vorschlag mit Umfang, Fixpreis und realistischem Zeitrahmen.</p></li>
@@ -297,6 +297,7 @@ const services = [
   }
 
   .home-hero__intro {
+    display: block;
     margin: 0 0 clamp(24px, 3.2vw, 36px);
     position: relative;
     z-index: 2;

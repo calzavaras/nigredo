@@ -28,7 +28,7 @@ const schema = JSON.stringify({
       "breadcrumb": { "@id": `${pageUrl}#breadcrumb` },
       "inLanguage": "de-CH",
       "datePublished": "2025-06-01",
-      "dateModified": "2026-10-28T12:00:00+01:00",
+      "dateModified": "2026-12-04T12:00:00+01:00",
       "isAccessibleForFree": true,
       "author": { "@id": "https://www.nigredo.ch/#person" },
       "publisher": { "@id": "https://www.nigredo.ch/#organization" },
@@ -106,6 +106,7 @@ const schema = JSON.stringify({
         { label: 'Über mich' }
       ]} />
       <h1 id="about-title" class="page-hero__title">
+        <span class="hero-topic" data-reveal-load style="--d: 20ms">Marco Calzavara, Gründer von Nigredo<span class="hero-topic__sep">: </span></span>
         <span class="reveal-line"><span class="reveal-line__in" style="--d: 60ms">Ein Mensch.</span></span><br>
         <span class="reveal-line"><span class="reveal-line__in gradient-text" style="--d: 170ms">1001 Ideen.</span></span>
       </h1>
@@ -129,7 +130,7 @@ const schema = JSON.stringify({
           />
         </picture>
         <figcaption>
-          <h2 class="about-profile__name">Marco Calzavara</h2>
+          <p class="about-profile__name">Marco Calzavara</p>
           <p class="about-profile__role">Gründer und direkter Ansprechpartner</p>
         </figcaption>
       </figure>
@@ -223,7 +224,7 @@ const schema = JSON.stringify({
     <div class="container">
       <div class="section-cta about-final-cta fade-up" data-reveal="group">
         <span class="cta-label">Direkter Austausch</span>
-        <h2 id="about-cta-title">Vielleicht ist die Form schon da.<br><span>Sie muss nur noch gefunden werden.</span></h2>
+        <h2 id="about-cta-title">Vielleicht ist die Form schon da.<br> <span>Sie muss nur noch gefunden werden.</span></h2>
         <p>Erzähl mir von dem Gedanken, der dich nicht loslässt, oder von dem Problem, das längst eine bessere Lösung verdient. Wir finden heraus, was darin steckt.</p>
         <div class="hero-cta-group">
           <a href="/kontakt/" class="btn btn-primary">Direkt schreiben</a>
@@ -382,6 +383,8 @@ const schema = JSON.stringify({
   .about-profile__name {
     margin: 0;
     color: #f5f5f7;
+    font-family: var(--font-heading);
+    font-weight: 700;
     font-size: 1.5rem;
     line-height: 1.1;
     letter-spacing: -0.02em;

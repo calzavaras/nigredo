@@ -40,6 +40,7 @@ if (pageNumber > 1) {
   <div class="container">
     <Breadcrumb items={breadcrumbItems} />
     <h1 id="referenzen-title" class="page-hero__title">
+      <span class="hero-topic" data-reveal-load style="--d: 20ms">{pageNumber > 1 ? `Referenzen für Websites, Software und KI, Seite ${pageNumber}` : 'Referenzen für Websites, Software und KI'}<span class="hero-topic__sep">: </span></span>
       <span class="reveal-line"><span class="reveal-line__in" style="--d: 60ms">Nicht nur gedacht.</span></span><br>
       <span class="reveal-line"><span class="reveal-line__in gradient-text" style="--d: 170ms">Wirklich gemacht.</span></span>
     </h1>
@@ -118,7 +119,7 @@ if (pageNumber > 1) {
   <div class="container">
     <div class="section-cta refs-final-cta fade-up" data-reveal="group">
       <span class="cta-label">Dein Projekt</span>
-      <h2 id="refs-cta-title">Dein Projekt fehlt noch.<br><span>Vielleicht beginnt es heute.</span></h2>
+      <h2 id="refs-cta-title">Dein Projekt fehlt noch.<br> <span>Vielleicht beginnt es heute.</span></h2>
       <p>Erzähl mir kurz, worum es geht. Wir klären Ausgangslage und Ziel, und du erfährst, wie ich es umsetzen würde.</p>
       <div class="hero-cta-group">
         <a href="/kontakt/" class="btn btn-primary">Kontakt aufnehmen</a>
