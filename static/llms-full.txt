@@ -48,7 +48,7 @@ Direkt mit mir, von der Idee bis zur Umsetzung:
 
 Wenn zusätzliche Fachleute nötig sind, koordiniert er sie. Für Auftraggeber bleibt die Zusammenarbeit einfach.
 
-Der nächste Schritt: Ein Satz, eine Skizze, ein umständlicher Ablauf oder eine Vorstellung davon, was besser werden könnte, genügen als Ausgangspunkt für eine Anfrage.
+Der nächste Schritt: Ein Satz, eine Skizze oder ein umständlicher Ablauf genügt als Ausgangspunkt für eine Anfrage.
 
 ## Websites, Software und KI
 
@@ -57,7 +57,7 @@ Title: Websites, Software und KI | Nigredo St. Gallen
 Description: Individuelle Websites, Software und KI-Lösungen für Selbstständige, KMU und Organisationen. Persönlich konzipiert, zum Fixpreis umgesetzt in St. Gallen.
 H1: Was digital noch fehlt, entwickle ich.
 
-Nigredo entwickelt digitale Produkte für Aufgaben, die Standardprodukte nicht überzeugend lösen. Aussage, Bedienung, Gestaltung und Technik folgen einer gemeinsamen Richtung. KI eröffnet Varianten und verkürzt Wege. Die Entscheidungen trifft Marco Calzavara.
+Nigredo entwickelt Websites, Software und digitale Werkzeuge für Aufgaben, die Standardprodukte nicht überzeugend lösen. KI eröffnet Varianten und verkürzt Wege. Die Entscheidungen trifft Marco Calzavara.
 
 Leistungsfelder:
 
