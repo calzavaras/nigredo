@@ -18,12 +18,9 @@
 }
 
 html {
-  -ms-overflow-style: none;
-  scrollbar-width: none;
-}
-
-html::-webkit-scrollbar {
-  display: none;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.18) transparent;
+  scrollbar-gutter: stable;
 }
 
 :root {
@@ -90,7 +87,17 @@ html::-webkit-scrollbar {
 
   --font-family: "Geist", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-heading: "Bricolage Grotesque", var(--font-family);
-  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+  /* Bewegungssystem (Motion-Redesign) */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-move: cubic-bezier(0.2, 0, 0, 1);
+  --ease-snap: cubic-bezier(0.68, -0.35, 0.27, 1.3);
+  --dur-1: 160ms;
+  --dur-2: 320ms;
+  --dur-3: 640ms;
+  --dur-4: 1000ms;
+  --stagger: 70ms;
+  --ease-spring: var(--ease-out);
 
   /* Spacing Scale - Pro-Level Fluidity */
   --section-py-lg: clamp(92px, 10vw, 144px);
@@ -407,23 +414,7 @@ a:focus:not(:focus-visible),
   box-shadow: none;
 }
 
-/* Animations */
-html.js-reveal .fade-up {
-  opacity: 0;
-  transform: translateY(14px);
-}
-
-.fade-up {
-  opacity: 1;
-  transform: none;
-  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-html.js-reveal .fade-up.visible {
-  opacity: 1;
-  transform: none;
-}
-
+/* Animations: Hervortreten siehe motion.css */
 .faq-article__content h2[id] {
   scroll-margin-top: calc(var(--header-safe-top) + 110px);
 }
@@ -1240,55 +1231,6 @@ nav {
   }
 }
 
-/* Seitenbezogene Einblendungen: gleiche Sprache, unterschiedliche Gewichtung. */
-html.js-reveal :is(
-  .faq-overview__intro,
-  .faq-article__header,
-  .legal-hero,
-  .not-found-page__inner,
-  .case-hero-content
-).fade-up {
-  transform: translateY(18px);
-}
-
-:is(
-  .faq-overview__intro,
-  .faq-article__header,
-  .legal-hero,
-  .not-found-page__inner,
-  .case-hero-content
-).fade-up {
-  transition:
-    opacity 0.76s var(--ease-spring),
-    transform 0.76s var(--ease-spring);
-}
-
-html.js-reveal :is(
-  .faq-overview__intro,
-  .faq-article__header,
-  .legal-hero,
-  .not-found-page__inner,
-  .case-hero-content
-).fade-up.visible {
-  transform: none;
-}
-
-html.js-reveal :is(.faq-card, .related-faqs__grid a, .legal-card).fade-up {
-  transform: translateY(18px) scale(0.988);
-}
-
-:is(.faq-card, .related-faqs__grid a, .legal-card).fade-up {
-  transition:
-    opacity 0.7s var(--ease-spring),
-    transform 0.7s var(--ease-spring),
-    border-color 0.32s ease,
-    background-color 0.32s ease;
-}
-
-html.js-reveal :is(.faq-card, .related-faqs__grid a, .legal-card).fade-up.visible {
-  transform: none;
-}
-
 @media (max-width: 980px) {
   .site-header-polish .nav-links {
     border-radius: var(--radius-lg);
@@ -1317,25 +1259,8 @@ html.js-reveal :is(.faq-card, .related-faqs__grid a, .legal-card).fade-up.visibl
   .site-header-polish .nav-container,
   .site-header-polish .nav-links a::after,
   :is(.contact-form-card, .contact-form-card__icon, .faq-card, .faq-card__number, .faq-card__body h2, .faq-card__body p, .faq-card__link),
-  :is(.legal-num, .refs-page-link),
-  :is(.faq-overview__intro, .faq-article__header, .legal-hero, .not-found-page__inner, .case-hero-content).fade-up,
-  :is(.faq-card, .related-faqs__grid a, .legal-card).fade-up {
+  :is(.legal-num, .refs-page-link) {
     transition: none !important;
-  }
-
-  html.js-reveal :is(
-    .faq-overview__intro,
-    .faq-article__header,
-    .legal-hero,
-    .not-found-page__inner,
-    .case-hero-content,
-    .faq-card,
-    .related-faqs__grid a,
-    .legal-card
-  ).fade-up {
-    filter: none;
-    opacity: 1;
-    transform: none;
   }
 }
 
@@ -1627,12 +1552,6 @@ html.js-reveal :is(.faq-card, .related-faqs__grid a, .legal-card).fade-up.visibl
 }
 
 @media (prefers-reduced-motion: reduce) and (min-width: 981px) {
-
-  html.js-reveal .fade-up {
-    opacity: 1;
-    transform: none;
-    transition: none;
-  }
 
   .gradient-text {
     animation: none;
@@ -2155,7 +2074,6 @@ html.js-reveal :is(.faq-card, .related-faqs__grid a, .legal-card).fade-up.visibl
   .btn,
 .card,
 .case-feature,
-.fade-up,
 .menu-toggle,
 .menu-toggle span {
     transition: none;
@@ -2534,54 +2452,8 @@ html.js-reveal :is(.faq-card, .related-faqs__grid a, .legal-card).fade-up.visibl
   padding-bottom: clamp(76px, 7vw, 102px);
 }
 
-/* Ein abgestimmtes Bewegungssystem statt identischer Fade-ups */
-html.js-reveal .home-hero .fade-up {
-  transform: translateY(20px);
-}
-
-.home-hero .fade-up {
-  transition:
-    opacity 0.78s var(--ease-spring),
-    transform 0.78s var(--ease-spring);
-}
-
-html.js-reveal .home-hero .fade-up.visible {
-  transform: none;
-}
-
-html.js-reveal .home-hero__title.fade-up {
-  clip-path: inset(0 0 14% 0);
-}
-
-.home-hero__title.fade-up {
-  transition:
-    opacity 0.82s var(--ease-spring),
-    transform 0.82s var(--ease-spring),
-    clip-path 0.86s var(--ease-spring);
-}
-
-html.js-reveal .home-hero__title.fade-up.visible {
-  clip-path: inset(0);
-}
-
 /* Tablet und Mobil */
 @media (max-width: 980px) {
-  html.js-reveal .fade-up,
-  html.js-reveal .fade-up.visible {
-    filter: none !important;
-  }
-
-  html.js-reveal .home-hero__title.fade-up,
-  html.js-reveal .home-hero__title.fade-up.visible {
-    clip-path: none;
-  }
-
-  .home-hero__title.fade-up {
-    transition:
-      opacity 0.82s var(--ease-spring),
-      transform 0.82s var(--ease-spring);
-  }
-
   .home-header-polish .nav-links {
     border-radius: var(--radius-lg);
   }
@@ -2638,21 +2510,7 @@ html.js-reveal .home-hero__title.fade-up.visible {
   .floating-header.home-header-polish,
 .home-header-polish .nav-container,
 .home-header-polish .nav-links a::after,
-.home-hero .btn-primary::after,
-.home-hero .fade-up,
-.home-services .fade-up,
-.home-work .fade-up,
-.home-about .fade-up {
+.home-hero .btn-primary::after {
     transition: none !important;
-  }
-
-  html.js-reveal .home-hero .fade-up,
-  html.js-reveal .home-services .fade-up,
-  html.js-reveal .home-work .fade-up,
-  html.js-reveal .home-about .fade-up {
-    clip-path: none;
-    filter: none;
-    opacity: 1;
-    transform: none;
   }
 }

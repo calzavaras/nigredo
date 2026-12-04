@@ -113,15 +113,15 @@ const schema = JSON.stringify({
       </a>
 
       <!-- Hero: Split Layout -->
-      <div class="case-hero fade-up">
+      <div class="case-hero">
         <div class="case-hero-content">
-          <h1 id="ki-voice-agent-title" class="home-hero__title case-hero-title">KI Voice Agent.<br><span class="gradient-text">Ohne Warteschleife.</span></h1>
-          <p class="hero-lead case-hero-lead">
+          <h1 id="ki-voice-agent-title" class="home-hero__title case-hero-title"><span class="reveal-line"><span class="reveal-line__in" style="--d: 60ms">KI Voice Agent.</span></span><br><span class="reveal-line"><span class="reveal-line__in gradient-text" style="--d: 170ms">Ohne Warteschleife.</span></span></h1>
+          <p class="hero-lead case-hero-lead" data-reveal-load style="--d: 350ms">
             Dieser Prototyp beantwortet wiederkehrende Fachfragen ohne Warteschleife. Der Agent ist rund um die Uhr erreichbar, spricht vier Sprachen und greift gezielt auf hinterlegtes Wissen zu AHV-Hilfsmitteln zu.
           </p>
         </div>
 
-        <div class="case-hero-visual">
+        <div class="case-hero-visual" data-reveal-load="frame" style="--d: 150ms">
           <div class="case-hero-canvas case-hero-canvas--purple">
             <button
               type="button"
@@ -230,8 +230,8 @@ const schema = JSON.stringify({
       </div>
 
       <!-- CTA -->
-      <div class="section case-final-section fade-up">
-        <div class="section-cta case-final-cta">
+      <div class="section case-final-section">
+        <div class="section-cta case-final-cta fade-up" data-reveal="group">
           <span class="cta-label">Der nächste Schritt</span>
           <h2>Noch zu viele<br><span>Warteschleifen?</span></h2>
           <p>Beschreibe kurz die Anfragen, die heute Zeit kosten. Wir prüfen, wo ein Voice Agent zuverlässig entlasten kann.</p>

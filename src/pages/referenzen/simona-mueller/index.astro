@@ -132,16 +132,16 @@ const schema = JSON.stringify({
         Alle Referenzen
       </a>
 
-      <div class="case-hero fade-up">
+      <div class="case-hero">
         <div class="case-hero-content">
-          <h1 id="simona-mueller-title" class="home-hero__title case-hero-title"><span class="case-hero-title-line">Simona Müller.</span> <span class="gradient-text">Achtsam bis zum Termin.</span></h1>
-          <p class="hero-lead case-hero-lead">Für Simona Müller entstand eine persönliche Praxiswebsite für Kinesiologie und Hypnose in Zuzwil. Echte Fotografie, klare Leistungsseiten, Online-Terminbuchung und robuste Formulare führen verständlich vom ersten Eindruck bis zur Kontaktaufnahme.</p>
-          <div class="hero-cta-group">
+          <h1 id="simona-mueller-title" class="home-hero__title case-hero-title"><span class="reveal-line case-hero-title-line"><span class="reveal-line__in" style="--d: 60ms">Simona Müller.</span></span> <span class="reveal-line"><span class="reveal-line__in gradient-text" style="--d: 170ms">Achtsam bis zum Termin.</span></span></h1>
+          <p class="hero-lead case-hero-lead" data-reveal-load style="--d: 350ms">Für Simona Müller entstand eine persönliche Praxiswebsite für Kinesiologie und Hypnose in Zuzwil. Echte Fotografie, klare Leistungsseiten, Online-Terminbuchung und robuste Formulare führen verständlich vom ersten Eindruck bis zur Kontaktaufnahme.</p>
+          <div class="hero-cta-group" data-reveal-load style="--d: 450ms">
             <a href={liveUrl} target="_blank" rel="noopener noreferrer" class="btn btn-primary">Website besuchen</a>
           </div>
         </div>
 
-        <div class="case-hero-visual">
+        <div class="case-hero-visual" data-reveal-load="frame" style="--d: 150ms">
           <div class="case-hero-canvas case-hero-canvas--simona">
             <button
               type="button"
@@ -220,8 +220,8 @@ const schema = JSON.stringify({
         <CaseMoreReferences />
       </div>
 
-      <div class="section case-final-section fade-up">
-        <div class="section-cta case-final-cta">
+      <div class="section case-final-section">
+        <div class="section-cta case-final-cta fade-up" data-reveal="group">
           <span class="cta-label">Der nächste Schritt</span>
           <h2>Soll deine Website schon vor dem ersten Gespräch<br><span>Vertrauen schaffen?</span></h2>
           <p>Wir ordnen Angebot, Inhalte, Bilder und Kontaktwege so, dass Interessierte verstehen, wer du bist und wie sie den nächsten Schritt gehen.</p>

@@ -105,9 +105,9 @@ const schema = JSON.stringify({
         { label: 'Start', href: '/' },
         { label: 'Über mich' }
       ]} />
-      <h1 id="about-title" class="page-hero__title fade-up">
-        Ein Mensch.<br>
-        <span class="gradient-text">1001 Ideen.</span>
+      <h1 id="about-title" class="page-hero__title">
+        <span class="reveal-line"><span class="reveal-line__in" style="--d: 60ms">Ein Mensch.</span></span><br>
+        <span class="reveal-line"><span class="reveal-line__in gradient-text" style="--d: 170ms">1001 Ideen.</span></span>
       </h1>
     </div>
   </section>
@@ -199,7 +199,7 @@ const schema = JSON.stringify({
 
   <section class="home-section about-principles" aria-labelledby="about-principles-title">
     <div class="container">
-      <div class="home-head fade-up">
+      <div class="home-head fade-up" data-reveal="group">
         <h2 id="about-principles-title" class="home-head__title">Was meine Arbeit antreibt.</h2>
       </div>
       <div class="open-cards">
@@ -221,11 +221,11 @@ const schema = JSON.stringify({
 
   <section class="about-final-section" aria-labelledby="about-cta-title">
     <div class="container">
-      <div class="section-cta about-final-cta fade-up">
+      <div class="section-cta about-final-cta fade-up" data-reveal="group">
         <span class="cta-label">Direkter Austausch</span>
         <h2 id="about-cta-title">Vielleicht ist die Form schon da.<br><span>Sie muss nur noch gefunden werden.</span></h2>
         <p>Erzähl mir von dem Gedanken, der dich nicht loslässt, oder von dem Problem, das längst eine bessere Lösung verdient. Wir finden heraus, was darin steckt.</p>
-        <div class="hero-cta-group">
+        <div class="hero-cta-group" data-reveal-load style="--d: 450ms">
           <a href="/kontakt/" class="btn btn-primary">Direkt schreiben</a>
           <a href="/referenzen/" class="section-link">Projekte ansehen <span aria-hidden="true">→</span></a>
         </div>

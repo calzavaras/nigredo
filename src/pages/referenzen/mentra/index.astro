@@ -113,15 +113,15 @@ const schema = JSON.stringify({
         Alle Referenzen
       </a>
 
-      <div class="case-hero fade-up">
+      <div class="case-hero">
         <div class="case-hero-content">
-          <h1 id="mentra-title" class="home-hero__title case-hero-title">Mentra.<br><span class="gradient-text">Wissen aus Videos.</span></h1>
-          <p class="hero-lead case-hero-lead">
+          <h1 id="mentra-title" class="home-hero__title case-hero-title"><span class="reveal-line"><span class="reveal-line__in" style="--d: 60ms">Mentra.</span></span><br><span class="reveal-line"><span class="reveal-line__in gradient-text" style="--d: 170ms">Wissen aus Videos.</span></span></h1>
+          <p class="hero-lead case-hero-lead" data-reveal-load style="--d: 350ms">
             Mentra verwandelt Videos in nutzbares Wissen. Die lokale Anwendung erfasst Inhalte, ordnet wichtige Stellen, beantwortet Fragen mit Quellen und plant Wiederholungen. Daten und Modelle bleiben dabei unter der Kontrolle des Kunden.
           </p>
         </div>
 
-        <div class="case-hero-visual">
+        <div class="case-hero-visual" data-reveal-load="frame" style="--d: 150ms">
           <div class="case-hero-canvas case-hero-canvas--mentra">
             <button
               type="button"
@@ -227,8 +227,8 @@ const schema = JSON.stringify({
         <CaseMoreReferences />
       </div>
 
-      <div class="section case-final-section fade-up">
-        <div class="section-cta case-final-cta">
+      <div class="section case-final-section">
+        <div class="section-cta case-final-cta fade-up" data-reveal="group">
           <span class="cta-label">Der nächste Schritt</span>
           <h2>Wie viel Wissen steckt ungenutzt<br><span>in deinen Videos?</span></h2>
           <p>Zeig mir, wo Wissen verloren geht oder zu lange gesucht wird. Gemeinsam klären wir, wie es für dein Team verfügbar wird.</p>

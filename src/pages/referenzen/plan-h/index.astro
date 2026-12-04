@@ -147,18 +147,18 @@ const schema = JSON.stringify({
         Alle Referenzen
       </a>
 
-      <div class="case-hero fade-up">
+      <div class="case-hero">
         <div class="case-hero-content">
-          <h1 id="plan-h-title" class="home-hero__title case-hero-title case-hero-title--plan-h"><span class="case-hero-title-line">Plan H.</span> <span class="gradient-text">Ruhig. Direkt. Vertrauensvoll.</span></h1>
-          <p class="hero-lead case-hero-lead">
+          <h1 id="plan-h-title" class="home-hero__title case-hero-title case-hero-title--plan-h"><span class="reveal-line case-hero-title-line"><span class="reveal-line__in" style="--d: 60ms">Plan H.</span></span> <span class="reveal-line"><span class="reveal-line__in gradient-text" style="--d: 170ms">Ruhig. Direkt. Vertrauensvoll.</span></span></h1>
+          <p class="hero-lead case-hero-lead" data-reveal-load style="--d: 350ms">
             Für Plan H entstand ein ruhiger Praxisauftritt, der Vertrauen aufbaut und technisch sauber arbeitet: lokale Google-Ausrichtung, strukturierte Daten, klare Angebotsseiten, sortierbare Stimmen und direkte Kontaktwege bis hin zum WhatsApp-Chat.
           </p>
-          <div class="hero-cta-group">
+          <div class="hero-cta-group" data-reveal-load style="--d: 450ms">
             <a href={liveUrl} target="_blank" rel="noopener noreferrer" class="btn btn-primary">Website besuchen</a>
           </div>
         </div>
 
-        <div class="case-hero-visual">
+        <div class="case-hero-visual" data-reveal-load="frame" style="--d: 150ms">
           <div class="case-hero-canvas case-hero-canvas--coral">
             <button
               type="button"
@@ -267,8 +267,8 @@ const schema = JSON.stringify({
         <CaseMoreReferences />
       </div>
 
-      <div class="section case-final-section fade-up">
-        <div class="section-cta case-final-cta">
+      <div class="section case-final-section">
+        <div class="section-cta case-final-cta fade-up" data-reveal="group">
           <span class="cta-label">Der nächste Schritt</span>
           <h2>Soll deine Praxis online so ruhig wirken<br><span>wie vor Ort?</span></h2>
           <p>Wir schauen gemeinsam auf den aktuellen Auftritt, die wichtigsten Ziele und die Schritte, die deine Website klarer machen.</p>

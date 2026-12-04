@@ -39,16 +39,16 @@ if (pageNumber > 1) {
 <section class="page-hero refs-hero" aria-labelledby="referenzen-title">
   <div class="container">
     <Breadcrumb items={breadcrumbItems} />
-    <h1 id="referenzen-title" class="page-hero__title fade-up">
-      Nicht nur gedacht.<br>
-      <span class="gradient-text">Wirklich gemacht.</span>
+    <h1 id="referenzen-title" class="page-hero__title">
+      <span class="reveal-line"><span class="reveal-line__in" style="--d: 60ms">Nicht nur gedacht.</span></span><br>
+      <span class="reveal-line"><span class="reveal-line__in gradient-text" style="--d: 170ms">Wirklich gemacht.</span></span>
     </h1>
-    <div class="page-hero__row fade-up delay-100">
-      <p class="page-hero__lead">
+    <div class="page-hero__row">
+      <p class="page-hero__lead" data-reveal-load style="--d: 350ms">
         Hier gibt es keine schönen Konzepte, die friedlich in einer Schublade schlafen. Diese Arbeiten sind aus konkreten Anforderungen entstanden und werden tatsächlich genutzt. Jedes Projekt beginnt anders. Am Ende zählt, dass etwas funktioniert, das vorher gefehlt hat.
       </p>
       {pageCount > 1 && (
-        <p class="page-hero__kicker">Seite {pageNumber} von {pageCount}</p>
+        <p class="page-hero__kicker" data-reveal-load style="--d: 450ms">Seite {pageNumber} von {pageCount}</p>
       )}
     </div>
   </div>
@@ -116,11 +116,11 @@ if (pageNumber > 1) {
 
 <section class="refs-final-section" aria-labelledby="refs-cta-title">
   <div class="container">
-    <div class="section-cta refs-final-cta fade-up">
+    <div class="section-cta refs-final-cta fade-up" data-reveal="group">
       <span class="cta-label">Dein Projekt</span>
       <h2 id="refs-cta-title">Dein Projekt fehlt noch.<br><span>Vielleicht beginnt es heute.</span></h2>
       <p>Erzähl mir kurz, worum es geht. Ich schaue mit dir auf Ausgangslage, Ziele und die passende Umsetzung.</p>
-      <div class="hero-cta-group">
+      <div class="hero-cta-group" data-reveal-load style="--d: 450ms">
         <a href="/kontakt/" class="btn btn-primary">Kontakt aufnehmen</a>
         <a href="/marco-calzavara/" class="section-link">Über mich <span aria-hidden="true">→</span></a>
       </div>

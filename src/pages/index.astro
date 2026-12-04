@@ -83,29 +83,29 @@ const services = [
 >
   <section class="home-hero" aria-labelledby="hero-title">
     <div class="container home-shell home-hero__inner">
-      <p class="home-hero__intro fade-up">Digitale Produkte aus St. Gallen</p>
-      <h1 id="hero-title" class="home-hero__title fade-up delay-100">
-        Ich arbeite weiter,<br>
-        <span class="home-gradient-text">wo andere aufhören.</span>
+      <p class="home-hero__intro" data-reveal-load style="--d: 250ms">Digitale Produkte aus St. Gallen</p>
+      <h1 id="hero-title" class="home-hero__title">
+        <span class="reveal-line"><span class="reveal-line__in">Ich arbeite weiter,</span></span><br>
+        <span class="reveal-line"><span class="reveal-line__in home-gradient-text" style="--d: 110ms">wo andere aufhören.</span></span>
       </h1>
       <div class="home-hero__row">
-        <p class="home-hero__lead fade-up delay-200">
+        <p class="home-hero__lead" data-reveal-load style="--d: 350ms">
           Ich entwickle individuelle Websites, KI-Lösungen und digitale Werkzeuge für Selbstständige, KMU und Organisationen. Von der ersten Idee bis zur Umsetzung arbeite ich direkt mit dir, bei Bedarf mit meinem Fachnetzwerk.
         </p>
-        <div class="home-actions fade-up delay-300">
+        <div class="home-actions" data-reveal-load style="--d: 450ms">
           <a href="/kontakt/" class="btn btn-primary">Vorhaben besprechen</a>
           <a href="/referenzen/" class="section-link">Arbeiten ansehen <span aria-hidden="true">→</span></a>
         </div>
       </div>
     </div>
-    <div class="home-shell home-hero__stage">
+    <div class="home-shell home-hero__stage" data-reveal-load="frame" style="--d: 150ms">
       <HomeStage />
     </div>
   </section>
 
   <section class="home-section home-work" aria-labelledby="work-title">
     <div class="container home-shell">
-      <div class="home-head fade-up">
+      <div class="home-head fade-up" data-reveal="group">
         <h2 id="work-title" class="home-head__title">Drei Projekte.<br><span>Keine Trockenübung.</span></h2>
         <div class="home-head__side">
           <p class="home-head__lead">Von der nativen macOS-App bis zur Praxiswebsite mit Online-Terminbuchung: Diese drei Arbeiten zeigen, wie unterschiedlich konkrete Aufgaben gelöst werden können.</p>
@@ -149,7 +149,7 @@ const services = [
 
   <section class="home-section home-services" aria-labelledby="services-title">
     <div class="container home-shell">
-      <div class="home-head fade-up">
+      <div class="home-head fade-up" data-reveal="group">
         <h2 id="services-title" class="home-head__title">Was ich möglich mache.</h2>
         <div class="home-head__side">
           <p class="home-head__lead">Drei Bereiche, ein Ansprechpartner: Ich verbinde die passende Lösung mit verständlichen Inhalten und einer klaren Gestaltung.</p>
@@ -189,7 +189,7 @@ const services = [
         </picture>
         <figcaption>Marco Calzavara · Nigredo, St. Gallen</figcaption>
       </figure>
-      <div class="about-split__content fade-up delay-100">
+      <div class="about-split__content fade-up" data-reveal="group">
         <h2 id="about-title" class="home-head__title">Direkt mit mir.<br><span>Von der Idee bis zur Umsetzung.</span></h2>
         <ol class="about-steps">
           <li><span class="about-steps__label">Zuhören</span><p>Du erklärst mir, was du erreichen möchtest.</p></li>

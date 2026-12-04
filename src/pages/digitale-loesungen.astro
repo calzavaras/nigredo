@@ -131,15 +131,15 @@ const schema = JSON.stringify({
         { label: 'Start', href: '/' },
         { label: 'Lösungen' }
       ]} />
-      <h1 id="loesungen-title" class="page-hero__title fade-up">
-        Was digital noch fehlt,<br>
-        <span class="gradient-text">entwickle ich.</span>
+      <h1 id="loesungen-title" class="page-hero__title">
+        <span class="reveal-line"><span class="reveal-line__in" style="--d: 60ms">Was digital noch fehlt,</span></span><br>
+        <span class="reveal-line"><span class="reveal-line__in gradient-text" style="--d: 170ms">entwickle ich.</span></span>
       </h1>
-      <div class="page-hero__row fade-up delay-100">
-        <p class="page-hero__lead">
+      <div class="page-hero__row">
+        <p class="page-hero__lead" data-reveal-load style="--d: 350ms">
           Ich entwickle Websites, Software und digitale Werkzeuge für Aufgaben, die Standardprodukte nicht überzeugend lösen. Aussage, Bedienung, Gestaltung und Technik folgen dabei einer gemeinsamen Richtung. KI eröffnet Varianten und verkürzt Wege. Die Entscheidungen treffe ich.
         </p>
-        <div class="page-hero__actions">
+        <div class="page-hero__actions" data-reveal-load style="--d: 450ms">
           <a href="/kontakt/" class="btn btn-primary">Projekt besprechen</a>
           <a href="/referenzen/" class="section-link">Referenzen ansehen <span aria-hidden="true">→</span></a>
         </div>
@@ -196,7 +196,7 @@ const schema = JSON.stringify({
   <section class="home-section solutions-process" aria-labelledby="solutions-process-title">
     <div class="container about-split solutions-process__grid">
       <div class="fade-up">
-        <p class="page-hero__kicker">Zusammenarbeit</p>
+        <p class="page-hero__kicker" data-reveal-load style="--d: 450ms">Zusammenarbeit</p>
         <h2 id="solutions-process-title" class="home-head__title">Vom Gedanken zum Produkt.<br><span>Ohne unnötige Ehrenrunde.</span></h2>
       </div>
       <ol class="about-steps solutions-steps fade-up delay-100">
@@ -209,7 +209,7 @@ const schema = JSON.stringify({
 
   <section class="section solutions-final-section" aria-labelledby="loesungen-cta-title">
     <div class="container">
-      <div class="section-cta solutions-final-cta fade-up">
+      <div class="section-cta solutions-final-cta fade-up" data-reveal="group">
         <span class="cta-label">Nächster Schritt</span>
         <h2 id="loesungen-cta-title">Was kostet dich heute<br><span>unnötig Zeit oder Nerven?</span></h2>
         <p>Du musst die Antwort noch nicht kennen. Beschreibe, wo es hakt oder unnötig kompliziert wird. Gemeinsam finden wir heraus, was wirklich hilft.</p>

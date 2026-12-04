@@ -108,18 +108,18 @@ const schema = JSON.stringify({
         Alle Referenzen
       </a>
 
-      <div class="case-hero fade-up">
+      <div class="case-hero">
         <div class="case-hero-content">
-          <h1 id="therapie-ost-title" class="home-hero__title case-hero-title">Therapie Ost.<br><span class="gradient-text">Direkt zum Termin.</span></h1>
-          <p class="hero-lead case-hero-lead">
+          <h1 id="therapie-ost-title" class="home-hero__title case-hero-title"><span class="reveal-line"><span class="reveal-line__in" style="--d: 60ms">Therapie Ost.</span></span><br><span class="reveal-line"><span class="reveal-line__in gradient-text" style="--d: 170ms">Direkt zum Termin.</span></span></h1>
+          <p class="hero-lead case-hero-lead" data-reveal-load style="--d: 350ms">
             Für Therapie Ost in St. Gallen entstand ein ruhiger, klar geführter Praxisauftritt. Er schafft Vertrauen, erklärt die Leistungen verständlich und führt Interessierte ohne Umwege zur Terminbuchung.
           </p>
-          <div class="hero-cta-group">
+          <div class="hero-cta-group" data-reveal-load style="--d: 450ms">
             <a href={liveUrl} target="_blank" rel="noopener noreferrer" class="btn btn-primary">Website besuchen</a>
           </div>
         </div>
 
-        <div class="case-hero-visual">
+        <div class="case-hero-visual" data-reveal-load="frame" style="--d: 150ms">
           <div class="case-hero-canvas case-hero-canvas--coral">
             <button
               type="button"
@@ -228,8 +228,8 @@ const schema = JSON.stringify({
         <CaseMoreReferences />
       </div>
 
-      <div class="section case-final-section fade-up">
-        <div class="section-cta case-final-cta">
+      <div class="section case-final-section">
+        <div class="section-cta case-final-cta fade-up" data-reveal="group">
           <span class="cta-label">Der nächste Schritt</span>
           <h2>Braucht deine Website<br><span>mehr Wirkung?</span></h2>
           <p>Wir klären gemeinsam, welche Botschaft und welche Struktur Menschen schneller zu deinem Angebot führen.</p>

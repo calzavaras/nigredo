@@ -112,15 +112,15 @@ const schema = JSON.stringify({
       </a>
 
       <!-- Hero: Split Layout -->
-      <div class="case-hero fade-up">
+      <div class="case-hero">
         <div class="case-hero-content">
-          <h1 id="dashboard-kantonsverwaltung-title" class="home-hero__title case-hero-title">Excel Dashboard.<br><span class="gradient-text">Ohne Cloud.</span></h1>
-          <p class="hero-lead case-hero-lead">
+          <h1 id="dashboard-kantonsverwaltung-title" class="home-hero__title case-hero-title"><span class="reveal-line"><span class="reveal-line__in" style="--d: 60ms">Excel Dashboard.</span></span><br><span class="reveal-line"><span class="reveal-line__in gradient-text" style="--d: 170ms">Ohne Cloud.</span></span></h1>
+          <p class="hero-lead case-hero-lead" data-reveal-load style="--d: 350ms">
             Dieses lokale Dashboard wertet sensible Personaldaten direkt im Browser aus. Excel-Dateien werden importiert, anonymisiert, visualisiert und als PDF ausgegeben, ohne Server, Cloud oder externe Datenübertragung.
           </p>
         </div>
 
-        <div class="case-hero-visual">
+        <div class="case-hero-visual" data-reveal-load="frame" style="--d: 150ms">
           <div class="case-hero-canvas case-hero-canvas--cyan">
             <button
               type="button"
@@ -218,8 +218,8 @@ const schema = JSON.stringify({
       </div>
 
       <!-- CTA -->
-      <div class="section case-final-section fade-up">
-        <div class="section-cta case-final-cta">
+      <div class="section case-final-section">
+        <div class="section-cta case-final-cta fade-up" data-reveal="group">
           <span class="cta-label">Lokale Daten</span>
           <h2>Welche Auswertung läuft noch<br><span>mit zu viel Handarbeit?</span></h2>
           <p>Erzähl mir, welche Daten verarbeitet werden sollen. Ich entwickle eine Lösung, die lokal bleibt und im Alltag funktioniert.</p>

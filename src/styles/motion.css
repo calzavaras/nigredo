@@ -1,0 +1,103 @@
+/*
+ * Motion-System «Aus der Skizze in die Form, aus dem Dunkel ins Spektrum»
+ *
+ * Fünf Bausteine: Skizzenrahmen, Lichtband, Massstab, Hervortreten,
+ * fliessende Seitenwechsel. Werte (Kurven, Dauern) stehen in :root von global.css.
+ * Animiert werden nur transform, opacity, translate, scale, rotate, clip-path und
+ * stroke-dashoffset. Jede Lade- und scrollgekoppelte Animation steht in
+ * prefers-reduced-motion: no-preference.
+ */
+
+/* ---------- Hervortreten beim Scrollen ---------- */
+
+html.js-reveal .fade-up {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.fade-up {
+  transition:
+    opacity var(--dur-3) var(--ease-out),
+    transform var(--dur-3) var(--ease-out);
+}
+
+html.js-reveal .fade-up.visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Gestaffelte Gruppe: Kinder erscheinen nacheinander. Animation statt Transition,
+   damit Hover-Übergänge der Kinder nicht überschrieben werden. */
+html.js-reveal .fade-up[data-reveal="group"] {
+  opacity: 1;
+  transform: none;
+}
+
+html.js-reveal .fade-up[data-reveal="group"]:not(.visible) > * {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html.js-reveal .fade-up[data-reveal="group"].visible > * {
+    animation: reveal-up var(--dur-3) var(--ease-out) backwards;
+    animation-delay: calc(var(--i, 0) * var(--stagger));
+  }
+}
+
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+}
+
+/* ---------- Hervortreten beim Laden (ohne JS, kein Flackern) ---------- */
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-reveal-load] {
+    animation: reveal-up var(--dur-3) var(--ease-out) backwards;
+    animation-delay: var(--d, 0ms);
+  }
+
+  [data-reveal-load="frame"] {
+    animation: reveal-frame 1200ms var(--ease-expo) backwards;
+    animation-delay: var(--d, 0ms);
+  }
+
+  .reveal-line__in {
+    animation: reveal-line var(--dur-4) var(--ease-expo) backwards;
+    animation-delay: var(--d, 0ms);
+  }
+}
+
+@keyframes reveal-frame {
+  from {
+    opacity: 0;
+    transform: translateY(48px);
+  }
+}
+
+@keyframes reveal-line {
+  from {
+    transform: translateY(112%);
+  }
+}
+
+/* Titelzeile als echte Maske; Polster lässt Akzente und Unterlängen frei. */
+.reveal-line {
+  display: inline-block;
+  vertical-align: top;
+  overflow: clip;
+  padding-block: 0.1em 0.22em;
+  margin-block: -0.1em -0.22em;
+}
+
+.reveal-line__in {
+  display: inline-block;
+}
+
+/* Kennzahlen springen nicht in der Breite. */
+.stat-row strong,
+.case-stat strong {
+  font-variant-numeric: tabular-nums;
+}

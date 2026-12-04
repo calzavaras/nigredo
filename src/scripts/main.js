@@ -4,6 +4,7 @@
  */
 
 import { initCookieConsent } from './cookie-consent.js';
+import { initReveal } from './motion/reveal.js';
 
 const TIMING = {
   LIGHTBOX_INIT_DELAY:  100,
@@ -50,7 +51,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initNavigation();
   initHeaderScrollState();
   initFaqAnchorNavigation();
-  initScrollAnimations();
+  initReveal();
   if (document.getElementById('contact-form')) initContactForm();
   if (document.querySelector('.lightbox-trigger')) setTimeout(initLightbox, TIMING.LIGHTBOX_INIT_DELAY);
   runWhenIdle(() => {
@@ -209,78 +210,6 @@ function initNavigation() {
       if (e.matches) closeNav();
     });
   }
-}
-
-function initScrollAnimations() {
-  const elements = Array.from(document.querySelectorAll('.fade-up'));
-  if (elements.length === 0) return;
-
-  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (prefersReducedMotion) {
-    elements.forEach(el => el.classList.add('visible'));
-
-    // Sanfte Überblendung ohne räumliche Bewegung auf allen Bildschirmgrössen.
-    if (!('IntersectionObserver' in window) ||
-        !('animate' in Element.prototype)) return;
-
-    const targets = [...elements];
-
-    const reveal = (element) => {
-      element.animate([{ opacity: 0.55 }, { opacity: 1 }], {
-        duration: 240,
-        easing: 'ease-out',
-      });
-    };
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        reveal(entry.target);
-        observer.unobserve(entry.target);
-      });
-    }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
-
-    const immediateRevealLine = window.innerHeight * 0.9;
-    targets.forEach((element) => {
-      if (element.getBoundingClientRect().top < immediateRevealLine) {
-        reveal(element);
-      } else {
-        observer.observe(element);
-      }
-    });
-    return;
-  }
-
-  if (!('IntersectionObserver' in window)) {
-    elements.forEach(el => el.classList.add('visible'));
-    return;
-  }
-
-  document.documentElement.classList.add('js-reveal');
-
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-      if (!entry.isIntersecting) return;
-      entry.target.classList.add('visible');
-      observer.unobserve(entry.target);
-    });
-  }, {
-    threshold: 0.12,
-    rootMargin: '0px 0px -8% 0px',
-  });
-
-  const immediateRevealLine = window.innerHeight * 0.9;
-  elements.forEach((element) => {
-    if (element.getBoundingClientRect().top < immediateRevealLine) {
-      // Let the initial state paint before starting the entrance transition.
-      if (document.visibilityState === 'hidden') {
-        element.classList.add('visible');
-      } else {
-        requestAnimationFrame(() => requestAnimationFrame(() => element.classList.add('visible')));
-      }
-    } else {
-      observer.observe(element);
-    }
-  });
 }
 
 function initCardSpotlight() {
