@@ -97,7 +97,6 @@ html {
   --dur-3: 640ms;
   --dur-4: 1000ms;
   --stagger: 70ms;
-  --ease-spring: var(--ease-out);
 
   /* Spacing Scale - Pro-Level Fluidity */
   --section-py-lg: clamp(92px, 10vw, 144px);
@@ -377,7 +376,7 @@ a:focus:not(:focus-visible),
   font-size: 1rem;
   line-height: 1;
   cursor: pointer;
-  transition: transform 0.28s var(--ease-spring), box-shadow 0.28s ease, background-color 0.28s ease, border-color 0.28s ease, color 0.28s ease;
+  transition: transform 0.28s var(--ease-out), box-shadow 0.28s ease, background-color 0.28s ease, border-color 0.28s ease, color 0.28s ease;
   border: 1px solid transparent;
   position: relative;
   z-index: 1;
@@ -403,7 +402,7 @@ a:focus:not(:focus-visible),
   color: #ffffff;
   border: 1px solid rgba(255, 255, 255, 0.16);
   background-image: none;
-  transition: transform 0.28s var(--ease-spring), border-color 0.28s ease, background-color 0.28s ease, color 0.28s ease;
+  transition: transform 0.28s var(--ease-out), border-color 0.28s ease, background-color 0.28s ease, color 0.28s ease;
 }
 
 .btn-ghost:hover {
@@ -419,18 +418,6 @@ a:focus:not(:focus-visible),
   scroll-margin-top: calc(var(--header-safe-top) + 110px);
 }
 
-.delay-100 {
-  transition-delay: 100ms;
-}
-
-.delay-200 {
-  transition-delay: 200ms;
-}
-
-.delay-300 {
-  transition-delay: 300ms;
-}
-
 /* Grid */
 
 .card {
@@ -441,7 +428,7 @@ a:focus:not(:focus-visible),
   border-radius: var(--radius-lg);
   padding: clamp(30px, 3vw, 40px) clamp(24px, 3vw, 32px);
   min-height: auto;
-  transition: transform 0.6s var(--ease-spring), box-shadow 0.6s ease, border-color 0.4s ease;
+  transition: transform 0.6s var(--ease-out), box-shadow 0.6s ease, border-color 0.4s ease;
   display: flex;
   flex-direction: column;
   position: relative;
@@ -640,7 +627,7 @@ nav {
   width: 18px;
   height: 1.5px;
   background: #fff;
-  transition: transform 0.32s var(--ease-spring), opacity 0.2s ease, background-color 0.25s ease;
+  transition: transform 0.32s var(--ease-out), opacity 0.2s ease, background-color 0.25s ease;
 }
 
 .menu-open .menu-toggle {
@@ -1059,20 +1046,20 @@ nav {
 }
 
 /* Der Header reagiert auf jeder Seite gleich ruhig auf den Scroll. */
-.floating-header.site-header-polish {
+.floating-header {
   transition: none;
 }
 
-.site-header-polish .nav-container {
+.floating-header .nav-container {
   transform-origin: top center;
   transition:
-    transform 0.32s var(--ease-spring),
+    transform 0.32s var(--ease-out),
     background-color 0.32s ease,
     border-color 0.32s ease,
     box-shadow 0.32s ease;
 }
 
-.site-header-polish.is-scrolled .nav-container {
+.floating-header.is-scrolled .nav-container {
   transform: translateY(-4px);
   background: rgba(12, 12, 15, 0.96);
   border-color: rgba(255, 255, 255, 0.11);
@@ -1081,7 +1068,7 @@ nav {
   -webkit-backdrop-filter: none;
 }
 
-.site-header-polish .nav-links a {
+.floating-header .nav-links a {
   position: relative;
 }
 
@@ -1101,7 +1088,7 @@ nav {
   margin-left: 10px;
   opacity: 0.56;
   transform: translateX(0) scale(0.92);
-  transition: opacity 0.22s ease, transform 0.28s var(--ease-spring);
+  transition: opacity 0.22s ease, transform 0.28s var(--ease-out);
 }
 
 :is(
@@ -1134,7 +1121,7 @@ nav {
     color 0.24s ease,
     background-color 0.24s ease,
     border-color 0.24s ease,
-    transform 0.3s var(--ease-spring);
+    transform 0.3s var(--ease-out);
 }
 
 .refs-page-link:not(.is-disabled):is(:hover, :focus-visible) {
@@ -1146,12 +1133,12 @@ nav {
   transition:
     border-color 0.36s ease,
     box-shadow 0.36s ease,
-    transform 0.42s var(--ease-spring);
+    transform 0.42s var(--ease-out);
 }
 
 .contact-form-card__icon {
   transition:
-    transform 0.4s var(--ease-spring),
+    transform 0.4s var(--ease-out),
     border-color 0.3s ease,
     background-color 0.3s ease;
 }
@@ -1172,7 +1159,7 @@ nav {
 /* FAQs und rechtliche Inhalte bleiben leicht, erhalten aber eindeutigere Interaktionszustände. */
 .faq-card {
   transition:
-    transform 0.42s var(--ease-spring),
+    transform 0.42s var(--ease-out),
     border-color 0.32s ease,
     background-color 0.32s ease;
 }
@@ -1181,7 +1168,7 @@ nav {
 .faq-card__body h2,
 .faq-card__body p,
 .faq-card__link {
-  transition: transform 0.34s var(--ease-spring), color 0.28s ease;
+  transition: transform 0.34s var(--ease-out), color 0.28s ease;
 }
 
 @media (hover: hover) and (pointer: fine) {
@@ -1195,7 +1182,7 @@ nav {
 .legal-card,
 .legal-item,
 .not-found-page__links a {
-  transition-timing-function: var(--ease-spring);
+  transition-timing-function: var(--ease-out);
 }
 
 .legal-item:hover .legal-num {
@@ -1204,7 +1191,7 @@ nav {
 }
 
 .legal-num {
-  transition: transform 0.36s var(--ease-spring), border-color 0.3s ease, background-color 0.3s ease;
+  transition: transform 0.36s var(--ease-out), border-color 0.3s ease, background-color 0.3s ease;
 }
 
 @media (hover: hover) and (pointer: fine) {
@@ -1214,17 +1201,17 @@ nav {
 }
 
 @media (max-width: 980px) {
-  .site-header-polish .nav-links {
+  .floating-header .nav-links {
     border-radius: var(--radius-lg);
   }
 
-  .site-header-polish .nav-links a {
+  .floating-header .nav-links a {
     border-radius: var(--radius-sm);
   }
 }
 
 @media (max-width: 620px) {
-  .site-header-polish.is-scrolled .nav-container {
+  .floating-header.is-scrolled .nav-container {
     transform: none;
   }
 
@@ -1234,7 +1221,7 @@ nav {
 }
 
 @media (prefers-reduced-motion: reduce) and (min-width: 981px) {
-  .site-header-polish .nav-container,
+  .floating-header .nav-container,
     :is(.contact-form-card, .contact-form-card__icon, .faq-card, .faq-card__number, .faq-card__body h2, .faq-card__body p, .faq-card__link),
   :is(.legal-num, .refs-page-link) {
     transition: none !important;
@@ -2324,34 +2311,6 @@ nav {
   overflow: hidden;
 }
 
-/* Ruhiger, kompakterer Header-Zustand nach dem Einstieg */
-.floating-header.home-header-polish {
-  transition: none;
-}
-
-.home-header-polish .nav-container {
-  transform-origin: top center;
-  transition:
-    transform 0.32s var(--ease-spring),
-    background-color 0.32s ease,
-    border-color 0.32s ease,
-    box-shadow 0.32s ease;
-}
-
-.home-header-polish.is-scrolled .nav-container {
-  transform: translateY(-4px);
-  background: rgba(12, 12, 15, 0.96);
-  border-color: rgba(255, 255, 255, 0.11);
-  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.32);
-  backdrop-filter: none;
-  -webkit-backdrop-filter: none;
-}
-
-.home-header-polish .nav-links a {
-  position: relative;
-}
-
-
 /* CTA- und Linkzustände */
 .home-hero .btn {
   min-height: 54px;
@@ -2366,7 +2325,7 @@ nav {
   transform: translateX(0) scale(0.92);
   transition:
     opacity 0.22s ease,
-    transform 0.28s var(--ease-spring);
+    transform 0.28s var(--ease-out);
 }
 
 .home-hero .btn-primary:hover::after,
@@ -2397,16 +2356,6 @@ nav {
 }
 
 /* Tablet und Mobil */
-@media (max-width: 980px) {
-  .home-header-polish .nav-links {
-    border-radius: var(--radius-lg);
-  }
-
-  .home-header-polish .nav-links a {
-    border-radius: var(--radius-sm);
-  }
-}
-
 @media (max-width: 860px) {
   .home-services,
   .home-work {
@@ -2422,10 +2371,6 @@ nav {
 }
 
 @media (max-width: 620px) {
-  .home-header-polish.is-scrolled .nav-container {
-    transform: none;
-  }
-
   .home-services {
     padding-top: 78px;
     padding-bottom: 70px;
@@ -2447,8 +2392,6 @@ nav {
 }
 
 @media (prefers-reduced-motion: reduce) and (min-width: 981px) {
-  .floating-header.home-header-polish,
-.home-header-polish .nav-container,
 .home-hero .btn-primary::after {
     transition: none !important;
   }

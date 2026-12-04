@@ -70,11 +70,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 function initHeaderScrollState() {
   const header = document.querySelector('.floating-header');
-  const homeHero = document.querySelector('.home-hero');
   if (!header) return;
-
-  header.classList.add('site-header-polish');
-  if (homeHero) header.classList.add('home-header-polish');
 
   let rafPending = false;
   function updateHeader() {
