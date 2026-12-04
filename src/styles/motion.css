@@ -148,15 +148,15 @@ html.js-reveal .fade-up[data-reveal="group"]:not(.visible) > * {
 
 /* ---------- Kopfzeile: gleitende Hover-Markierung ---------- */
 
-.nav-links {
-  position: relative;
-}
-
 .nav-indicator {
   display: none;
 }
 
 @media (min-width: 981px) {
+  .nav-links {
+    position: relative;
+  }
+
   .nav-indicator {
     display: block;
     position: absolute;
@@ -232,4 +232,33 @@ html.js-reveal .fade-up[data-reveal="group"]:not(.visible) > * {
 
 .section-link:is(:hover, :focus-visible) span {
   translate: 4px 0;
+}
+
+/* ---------- Lichtband im Kopfbereich ---------- */
+
+.spectrum-band {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: min(110lvh, 1100px);
+  z-index: -1;
+  pointer-events: none;
+  display: none;
+  opacity: 0;
+  transition: opacity 1.4s ease;
+  -webkit-mask-image: linear-gradient(#000 55%, transparent);
+  mask-image: linear-gradient(#000 55%, transparent);
+}
+
+body:has(.home-hero, .page-hero) .spectrum-band {
+  display: block;
+}
+
+.spectrum-band.is-ready {
+  opacity: 1;
+}
+
+.spectrum-band.is-instant {
+  transition-duration: 300ms;
 }

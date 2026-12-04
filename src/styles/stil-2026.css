@@ -30,7 +30,7 @@
 
 .home-head__title {
   margin: 0;
-  font-size: clamp(2.3rem, 4.4vw, 3.5rem);
+  font-size: clamp(2.4rem, 5vw, 4.25rem);
   line-height: 1.02;
   letter-spacing: -0.035em;
   text-wrap: balance;
@@ -1057,5 +1057,28 @@
     order: -1;
     flex-basis: 100%;
     justify-content: center;
+  }
+}
+
+/* Farbzündung: Die zweite Titelzeile startet weiss, der Verlauf läuft von links ein. */
+@property --ignite {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 112%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .page-hero__title .gradient-text,
+  .case-hero-title .gradient-text {
+    background-image:
+      linear-gradient(90deg, transparent calc(var(--ignite) - 12%), #f5f5f7 var(--ignite)),
+      var(--case-title-gradient, var(--page-title-gradient));
+    animation: ignite 1100ms var(--ease-out) 700ms backwards;
+  }
+}
+
+@keyframes ignite {
+  from {
+    --ignite: 0%;
   }
 }

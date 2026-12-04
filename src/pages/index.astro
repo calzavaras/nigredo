@@ -224,6 +224,38 @@ const services = [
 
   .home-hero {
     --home-divider: rgba(255, 255, 255, 0.08);
+    --hero-shell: 1120px;
+  }
+
+  @media (min-width: 1360px) {
+    .home-hero {
+      --hero-shell: 1280px;
+    }
+
+    .home-hero__inner {
+      width: min(var(--hero-shell), calc(100% - (2 * var(--container-gutter))));
+    }
+  }
+
+  @property --ignite {
+    syntax: "<percentage>";
+    inherits: false;
+    initial-value: 112%;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .home-gradient-text {
+      background-image:
+        linear-gradient(90deg, transparent calc(var(--ignite) - 12%), #f5f5f7 var(--ignite)),
+        var(--page-title-gradient);
+      animation: ignite 1100ms var(--ease-out) 600ms backwards;
+    }
+  }
+
+  @keyframes ignite {
+    from {
+      --ignite: 0%;
+    }
   }
 
   .home-gradient-text {
@@ -270,11 +302,11 @@ const services = [
   .home-hero__title {
     position: relative;
     z-index: 2;
-    max-width: 940px;
+    max-width: none;
     margin: 0;
-    font-size: clamp(3.35rem, 6.85vw, 5.75rem);
-    line-height: 1;
-    letter-spacing: -0.036em;
+    font-size: clamp(3.35rem, 8vw, 7.5rem);
+    line-height: 0.96;
+    letter-spacing: -0.045em;
   }
 
   .home-hero__row {
@@ -288,18 +320,18 @@ const services = [
   .home-hero__stage {
     position: relative;
     z-index: 1;
-    width: min(1120px, calc(100% - (2 * var(--container-gutter))));
+    width: min(1320px, calc(100% - (2 * var(--container-gutter))));
     margin: clamp(44px, 5vw, 72px) auto 0;
   }
 
   .home-hero__lead {
     position: relative;
     z-index: 2;
-    max-width: 480px;
+    max-width: 44ch;
     margin: 0;
     color: var(--text-body);
-    font-size: 1.08rem;
-    line-height: 1.62;
+    font-size: 1.2rem;
+    line-height: 1.5;
     text-wrap: pretty;
   }
 
@@ -334,6 +366,13 @@ const services = [
 
     .home-hero__title {
       font-size: clamp(3rem, 9.6vw, 4.7rem);
+      line-height: 1;
+      letter-spacing: -0.036em;
+    }
+
+    .home-hero__lead {
+      font-size: 1.08rem;
+      line-height: 1.62;
     }
   }
 

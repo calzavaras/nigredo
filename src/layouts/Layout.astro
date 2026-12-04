@@ -8,6 +8,7 @@ import { resolve } from 'node:path';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import CookieConsent from '../components/CookieConsent.astro';
+import SpectrumBand from '../components/SpectrumBand.astro';
 
 interface Props {
   title: string;
@@ -310,6 +311,7 @@ const siteIdentitySchema = JSON.stringify({
 <body>
 
   <a href="#main-content" class="skip-link">Zum Hauptinhalt springen</a>
+  <SpectrumBand />
 
   <Header />
 

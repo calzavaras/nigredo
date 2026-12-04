@@ -6,6 +6,7 @@
 import { initCookieConsent } from './cookie-consent.js';
 import { initReveal } from './motion/reveal.js';
 import { initNav } from './motion/nav.js';
+import { initSpectrum } from './motion/spectrum.js';
 
 const TIMING = {
   LIGHTBOX_INIT_DELAY:  100,
@@ -51,6 +52,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initCookieConsent();
   initNavigation();
   initNav();
+  initSpectrum();
   initHeaderScrollState();
   initFaqAnchorNavigation();
   initReveal();
