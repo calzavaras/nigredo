@@ -113,19 +113,19 @@ const services = [
         </div>
       </div>
 
-      <div class="work-grid">
-        {showcase.map((reference, index) => (
+      <div class="work-grid work-grid--rows">
+        {showcase.map((reference) => (
           <article
-            class={`work-card${index === 0 ? ' work-card--lead' : ''} fade-up${index > 0 ? ` delay-${index * 100}` : ''}`}
+            class="work-card"
             style={`--card-accent: ${reference.accent};`}
           >
-            <div class="work-card__visual">
+            <div class="work-card__visual" data-sketch>
               <ReferenzVisual
                 reference={reference}
-                sizes={index === 0 ? '(max-width: 860px) calc(100vw - 48px), 640px' : '(max-width: 860px) calc(100vw - 48px), 540px'}
+                sizes="(max-width: 860px) calc(100vw - 48px), 740px"
               />
             </div>
-            <div class="work-card__body">
+            <div class="work-card__body fade-up" data-reveal="group">
               <p class="work-card__meta"><span>{reference.badge.text}</span><span>{reference.year}</span></p>
               <h3 class="work-card__title">
                 <a href={reference.href} class="work-card__link" aria-label={reference.ariaLabel}>{reference.listTitle}</a>
@@ -174,7 +174,7 @@ const services = [
 
   <section class="home-section home-about" aria-labelledby="about-title">
     <div class="container home-shell about-split">
-      <figure class="about-split__portrait fade-up">
+      <figure class="about-split__portrait" data-sketch>
         <picture>
           <source srcset="/assets/marco-calzavara-home-v5-photo-500.avif 500w, /assets/marco-calzavara-home-v5-photo-750.avif 750w" sizes="(max-width: 860px) 80vw, 420px" type="image/avif">
           <source srcset="/assets/marco-calzavara-home-v5-photo-500.webp 500w, /assets/marco-calzavara-home-v5-photo-750.webp 750w" sizes="(max-width: 860px) 80vw, 420px" type="image/webp">
@@ -220,6 +220,10 @@ const services = [
     --text-body: rgba(245, 245, 247, 0.76);
     --text-soft: rgba(255, 255, 255, 0.64);
     --text-faint: rgba(255, 255, 255, 0.5);
+  }
+
+  .home-about {
+    padding-bottom: clamp(120px, 15vw, 220px);
   }
 
   .home-hero {

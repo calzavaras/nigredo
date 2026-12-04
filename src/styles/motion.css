@@ -262,3 +262,197 @@ body:has(.home-hero, .page-hero) .spectrum-band {
 .spectrum-band.is-instant {
   transition-duration: 300ms;
 }
+
+/* ---------- Skizzenrahmen (Signatur) ---------- */
+
+[data-sketch] {
+  position: relative;
+}
+
+.sketch {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Strichfarbe wie die Skizze auf der Bühne (.home-stage__sketch). */
+.sketch rect {
+  fill: none;
+  stroke: rgba(205, 186, 255, 0.72);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+}
+
+html.js-reveal [data-sketch]:not(.is-drawn) > :not(.sketch) {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-sketch].is-drawn > .sketch {
+    animation:
+      sketch-settle 420ms var(--ease-snap) 620ms backwards,
+      sketch-fade 400ms ease 1300ms forwards;
+  }
+
+  [data-sketch].is-drawn > .sketch rect {
+    animation: sketch-draw 700ms cubic-bezier(0.65, 0, 0.35, 1) forwards;
+  }
+
+  [data-sketch].is-drawn > :not(.sketch) {
+    animation: sketch-fill 700ms var(--ease-out) 760ms backwards;
+  }
+}
+
+/* Mobil ohne Drehung: nur zeichnen, füllen, ausblenden. */
+@media (prefers-reduced-motion: no-preference) and (max-width: 860px) {
+  [data-sketch].is-drawn > .sketch {
+    animation: sketch-fade 400ms ease 1300ms forwards;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sketch {
+    display: none;
+  }
+
+  [data-sketch].is-drawn > :not(.sketch) {
+    animation: sketch-fill-soft 240ms ease-out backwards;
+    animation-duration: 240ms !important;
+  }
+}
+
+@keyframes sketch-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes sketch-settle {
+  from {
+    rotate: -1.2deg;
+    scale: 1.01;
+  }
+}
+
+@keyframes sketch-fade {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes sketch-fill {
+  from {
+    opacity: 0;
+    scale: 1.03;
+  }
+}
+
+@keyframes sketch-fill-soft {
+  from {
+    opacity: 0;
+  }
+}
+
+/* ---------- Projekte als Projektbühnen (Startseite) ---------- */
+
+@media (min-width: 1360px) {
+  .home-work .home-shell {
+    width: min(1280px, calc(100% - (2 * var(--container-gutter))));
+  }
+}
+
+.home-work .home-head {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+}
+
+.home-work .home-head__lead {
+  max-width: 46ch;
+}
+
+.work-grid--rows {
+  display: block;
+}
+
+.work-grid--rows .work-card {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  align-items: center;
+  column-gap: clamp(16px, 2vw, 28px);
+  padding: clamp(64px, 8vw, 120px) 0;
+  border: 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 0;
+  background: none;
+  transition: border-color var(--dur-3) var(--ease-out);
+}
+
+.work-grid--rows .work-card:first-child {
+  padding-top: clamp(24px, 3vw, 48px);
+}
+
+.work-grid--rows .work-card:hover,
+.work-grid--rows .work-card:focus-within {
+  border-color: color-mix(in srgb, var(--card-accent) 70%, transparent);
+}
+
+.work-grid--rows .work-card__visual {
+  grid-column: 1 / span 7;
+}
+
+.work-grid--rows .work-card__body {
+  grid-column: 9 / span 4;
+  padding: 0;
+}
+
+.work-grid--rows .work-card__title {
+  font-size: clamp(1.6rem, 2.6vw, 2.2rem);
+}
+
+.work-grid--rows .work-card__visual .referenz-visual__image {
+  transition: transform 900ms var(--ease-out);
+}
+
+.work-grid--rows .work-card:hover .work-card__visual .referenz-visual__image {
+  transform: scale(1.03);
+}
+
+.work-grid--rows .work-card:has(.work-card__link:focus-visible) {
+  outline-offset: 8px;
+}
+
+@media (max-width: 860px) {
+  .work-grid--rows .work-card {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 28px;
+    padding: 56px 0;
+  }
+
+  .work-grid--rows .work-card__visual,
+  .work-grid--rows .work-card__body {
+    grid-column: 1;
+  }
+}
+
+/* Bild setzt sich beim Scrollen (auf dem Bildrahmen, das img trägt den Hover-Zoom). */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    :is(.work-grid--rows, .refs-list-section) .referenz-visual__picture {
+      animation: image-settle linear both;
+      animation-timeline: view();
+      animation-range: entry 10% cover 45%;
+    }
+  }
+}
+
+@keyframes image-settle {
+  from {
+    scale: 1.08;
+  }
+}

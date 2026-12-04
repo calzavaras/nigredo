@@ -7,6 +7,7 @@ import { initCookieConsent } from './cookie-consent.js';
 import { initReveal } from './motion/reveal.js';
 import { initNav } from './motion/nav.js';
 import { initSpectrum } from './motion/spectrum.js';
+import { initSketch } from './motion/sketch.js';
 
 const TIMING = {
   LIGHTBOX_INIT_DELAY:  100,
@@ -56,6 +57,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initHeaderScrollState();
   initFaqAnchorNavigation();
   initReveal();
+  initSketch();
   if (document.getElementById('contact-form')) initContactForm();
   if (document.querySelector('.lightbox-trigger')) setTimeout(initLightbox, TIMING.LIGHTBOX_INIT_DELAY);
   runWhenIdle(() => {
