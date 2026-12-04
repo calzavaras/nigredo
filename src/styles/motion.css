@@ -68,6 +68,13 @@ html.js-reveal .fade-up[data-reveal="group"]:not(.visible) > * {
     animation: reveal-line var(--dur-4) var(--ease-expo) backwards;
     animation-delay: var(--d, 0ms);
   }
+
+  /* Verlaufszeilen: Maske und Farbzündung gemeinsam, sonst verdrängt die Zündung die Maske. */
+  h1 .reveal-line__in:is(.gradient-text, .home-gradient-text) {
+    animation:
+      reveal-line var(--dur-4) var(--ease-expo) var(--d, 0ms) backwards,
+      ignite 1100ms var(--ease-out) 650ms backwards;
+  }
 }
 
 @keyframes reveal-frame {
