@@ -1085,24 +1085,6 @@ nav {
   position: relative;
 }
 
-.site-header-polish .nav-links a::after {
-  content: "";
-  position: absolute;
-  right: 18px;
-  bottom: 7px;
-  left: 18px;
-  height: 1px;
-  background: color-mix(in srgb, var(--page-accent-b) 62%, white 38%);
-  opacity: 0;
-  transform: scaleX(0.4);
-  transition: opacity 0.26s ease, transform 0.32s var(--ease-spring);
-}
-
-.site-header-polish .nav-links a:hover::after,
-.site-header-polish .nav-links a.active::after {
-  opacity: 0.72;
-  transform: scaleX(1);
-}
 
 /* Abschlussaktionen erhalten denselben klaren, aber zurückhaltenden Impuls. */
 :is(
@@ -1239,10 +1221,6 @@ nav {
   .site-header-polish .nav-links a {
     border-radius: var(--radius-sm);
   }
-
-  .site-header-polish .nav-links a::after {
-    display: none;
-  }
 }
 
 @media (max-width: 620px) {
@@ -1257,8 +1235,7 @@ nav {
 
 @media (prefers-reduced-motion: reduce) and (min-width: 981px) {
   .site-header-polish .nav-container,
-  .site-header-polish .nav-links a::after,
-  :is(.contact-form-card, .contact-form-card__icon, .faq-card, .faq-card__number, .faq-card__body h2, .faq-card__body p, .faq-card__link),
+    :is(.contact-form-card, .contact-form-card__icon, .faq-card, .faq-card__number, .faq-card__body h2, .faq-card__body p, .faq-card__link),
   :is(.legal-num, .refs-page-link) {
     transition: none !important;
   }
@@ -2327,13 +2304,12 @@ nav {
   text-decoration: none;
   padding-bottom: 5px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.14);
-  transition: color 0.3s ease, border-color 0.3s ease, gap 0.3s ease;
+  transition: color 0.3s ease, border-color 0.3s ease;
 }
 
 .section-link:hover {
   color: #fff;
   border-color: rgba(255, 255, 255, 0.42);
-  gap: 12px;
 }
 
 @media (hover: none) and (pointer: coarse) {
@@ -2375,24 +2351,6 @@ nav {
   position: relative;
 }
 
-.home-header-polish .nav-links a::after {
-  content: "";
-  position: absolute;
-  right: 18px;
-  bottom: 7px;
-  left: 18px;
-  height: 1px;
-  background: color-mix(in srgb, var(--page-accent-b) 62%, white 38%);
-  opacity: 0;
-  transform: scaleX(0.4);
-  transition: opacity 0.26s ease, transform 0.32s var(--ease-spring);
-}
-
-.home-header-polish .nav-links a:hover::after,
-.home-header-polish .nav-links a.active::after {
-  opacity: 0.72;
-  transform: scaleX(1);
-}
 
 /* CTA- und Linkzustände */
 .home-hero .btn {
@@ -2421,20 +2379,6 @@ nav {
   transform: translateY(0) scale(0.985);
 }
 
-.home-hero .section-link span,
-.home-work .section-link span,
-.home-about .section-link span {
-  transition: transform 0.3s var(--ease-spring);
-}
-
-.home-hero .section-link:hover span,
-.home-hero .section-link:focus-visible span,
-.home-work .section-link:hover span,
-.home-work .section-link:focus-visible span,
-.home-about .section-link:hover span,
-.home-about .section-link:focus-visible span {
-  transform: translateX(3px);
-}
 
 /* Bewusst variierter Seitenrhythmus statt identischer Section-Abstände */
 .home-services {
@@ -2460,10 +2404,6 @@ nav {
 
   .home-header-polish .nav-links a {
     border-radius: var(--radius-sm);
-  }
-
-  .home-header-polish .nav-links a::after {
-    display: none;
   }
 }
 
@@ -2509,7 +2449,6 @@ nav {
 @media (prefers-reduced-motion: reduce) and (min-width: 981px) {
   .floating-header.home-header-polish,
 .home-header-polish .nav-container,
-.home-header-polish .nav-links a::after,
 .home-hero .btn-primary::after {
     transition: none !important;
   }

@@ -101,3 +101,135 @@ html.js-reveal .fade-up[data-reveal="group"]:not(.visible) > * {
 .case-stat strong {
   font-variant-numeric: tabular-nums;
 }
+
+/* ---------- Fliessende Seitenwechsel (View Transitions) ---------- */
+
+@view-transition {
+  navigation: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  @view-transition {
+    navigation: none;
+  }
+}
+
+.nav-container {
+  view-transition-name: site-header;
+}
+
+@media (min-width: 981px) {
+  .nav-links a.active {
+    view-transition-name: nav-active;
+  }
+}
+
+::view-transition-group(site-header) {
+  border-radius: var(--radius-pill);
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 280ms;
+  animation-timing-function: var(--ease-move);
+}
+
+::view-transition-group(*) {
+  animation-duration: 450ms;
+  animation-timing-function: var(--ease-move);
+}
+
+::view-transition-old(.ref-visual),
+::view-transition-new(.ref-visual) {
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+/* ---------- Kopfzeile: gleitende Hover-Markierung ---------- */
+
+.nav-links {
+  position: relative;
+}
+
+.nav-indicator {
+  display: none;
+}
+
+@media (min-width: 981px) {
+  .nav-indicator {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: var(--nav-w, 0px);
+    height: var(--nav-h, 0px);
+    translate: var(--nav-x, 0px) var(--nav-y, 0px);
+    border-radius: var(--radius-pill);
+    background: rgba(255, 255, 255, 0.06);
+    opacity: 0;
+    pointer-events: none;
+    z-index: 0;
+    transition: opacity var(--dur-1) ease;
+  }
+
+  .nav-indicator.is-active {
+    opacity: 1;
+  }
+
+  /* Erst nach der ersten Positionierung gleiten, damit sie nicht vom Rand einfliegt. */
+  .nav-indicator.is-tracking {
+    transition:
+      translate var(--dur-2) var(--ease-out),
+      opacity var(--dur-1) ease;
+  }
+
+  .nav-links a {
+    position: relative;
+    z-index: 1;
+  }
+
+  /* Der Hover-Hintergrund liegt jetzt auf der Markierung. */
+  .nav-links:has(.nav-indicator.is-active) a:hover:not(.active) {
+    background: transparent;
+  }
+}
+
+/* ---------- Mobilmenü: Links gestaffelt ---------- */
+
+@media (max-width: 980px) and (prefers-reduced-motion: no-preference) {
+  .nav-links.mobile-active a {
+    animation: reveal-menu-link var(--dur-2) var(--ease-out) backwards;
+  }
+
+  .nav-links.mobile-active a:nth-of-type(2) { animation-delay: 40ms; }
+  .nav-links.mobile-active a:nth-of-type(3) { animation-delay: 80ms; }
+  .nav-links.mobile-active a:nth-of-type(4) { animation-delay: 120ms; }
+  .nav-links.mobile-active a:nth-of-type(5) { animation-delay: 160ms; }
+}
+
+@keyframes reveal-menu-link {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+/* ---------- Schaltflächen und Textlinks ---------- */
+
+.btn {
+  transition-property: transform, scale, box-shadow, background-color, border-color, color;
+}
+
+.btn:active {
+  scale: 0.97;
+}
+
+.section-link span {
+  display: inline-block;
+  transition: translate var(--dur-2) var(--ease-out);
+}
+
+.section-link:is(:hover, :focus-visible) span {
+  translate: 4px 0;
+}

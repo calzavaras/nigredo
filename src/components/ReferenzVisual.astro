@@ -8,9 +8,10 @@ interface Props {
 }
 
 const { reference, sizes, priority = false } = Astro.props;
+const transitionSlug = reference.href.split('/').filter(Boolean).pop();
 ---
 
-<div class={`referenz-visual referenz-visual--${reference.frame}`}>
+<div class={`referenz-visual referenz-visual--${reference.frame}`} data-vt={`ref-${transitionSlug}`}>
   {reference.frame !== 'none' && (
     <div class="referenz-visual__chrome">
       <span class="referenz-visual__dots" aria-hidden="true">

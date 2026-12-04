@@ -5,6 +5,7 @@
 
 import { initCookieConsent } from './cookie-consent.js';
 import { initReveal } from './motion/reveal.js';
+import { initNav } from './motion/nav.js';
 
 const TIMING = {
   LIGHTBOX_INIT_DELAY:  100,
@@ -49,6 +50,7 @@ function unlockScroll() {
 document.addEventListener('DOMContentLoaded', () => {
   initCookieConsent();
   initNavigation();
+  initNav();
   initHeaderScrollState();
   initFaqAnchorNavigation();
   initReveal();
@@ -610,7 +612,7 @@ function initMagneticButtons() {
 
     btn.addEventListener('mouseenter', () => {
       // Snappy follow while tracking the cursor (override the CSS spring).
-      btn.style.transition = 'transform 0.15s ease-out';
+      btn.style.transition = 'transform 0.15s ease-out, scale 160ms';
       btn.style.willChange = 'transform';
     });
 
