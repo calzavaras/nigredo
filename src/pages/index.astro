@@ -156,17 +156,20 @@ const services = [
         </div>
       </div>
 
-      <div class="service-grid">
+      <div class="service-index" data-service-index>
+        <div class="service-frame" data-sketch aria-hidden="true"><span class="service-frame__surface"></span></div>
         {services.map((service, index) => (
-          <a href={service.href} class={`service-card service-card--${service.visual} fade-up${index > 0 ? ` delay-${index * 100}` : ''}`}>
-            <div class="service-card__visual" aria-hidden="true">
+          <Fragment>
+            <div class="service-slot" data-slot={index} data-active={index === 0 ? '' : undefined} aria-hidden="true">
               <ServiceVisual type={service.visual} />
             </div>
-            <span class="service-card__label">{service.label}</span>
-            <h3 class="service-card__title">{service.title}</h3>
-            <p class="service-card__text">{service.text}</p>
-            <span class="service-card__arrow" aria-hidden="true">→</span>
-          </a>
+            <a href={service.href} class="service-row" data-slot={index} data-active={index === 0 ? '' : undefined}>
+              <span class="service-row__label">{service.label}</span>
+              <h3 class="service-row__title">{service.title}</h3>
+              <p class="service-row__text">{service.text}</p>
+              <span class="service-row__arrow" aria-hidden="true">→</span>
+            </a>
+          </Fragment>
         ))}
       </div>
     </div>

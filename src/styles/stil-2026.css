@@ -287,11 +287,10 @@
 }
 
 .service-card__label {
-  color: var(--text-faint);
-  font-size: 0.74rem;
+  color: var(--text-soft);
+  font-size: 0.86rem;
   font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
 }
 
 .service-card__title {
@@ -1080,5 +1079,214 @@
 @keyframes ignite {
   from {
     --ignite: 0%;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Leistungen der Startseite: Index mit grosser Fläche                  */
+/* ------------------------------------------------------------------ */
+
+.service-index {
+  display: grid;
+  gap: 20px;
+  margin-top: clamp(48px, 6vw, 72px);
+}
+
+.service-slot,
+.service-frame {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  border-radius: 22px;
+}
+
+.service-slot {
+  overflow: hidden;
+  background:
+    radial-gradient(70% 60% at 20% 10%, oklch(62% 0.26 342 / 0.16), transparent 70%),
+    radial-gradient(70% 60% at 90% 100%, oklch(60% 0.22 262 / 0.2), transparent 70%),
+    #0b0b0f;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.service-frame {
+  display: none;
+}
+
+.service-row {
+  position: relative;
+  display: grid;
+  gap: 10px;
+  padding: 26px 0 30px 24px;
+  color: inherit;
+  text-decoration: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.service-row::before {
+  content: "";
+  position: absolute;
+  top: 26px;
+  bottom: 30px;
+  left: 0;
+  width: 2px;
+  border-radius: 2px;
+  background: linear-gradient(180deg, var(--page-accent-a), var(--page-accent-b));
+  transform: scaleY(0);
+  transform-origin: 50% 0;
+  transition: transform var(--dur-2) var(--ease-out);
+}
+
+.service-row[data-active]::before {
+  transform: scaleY(1);
+}
+
+.service-row__label {
+  color: var(--text-soft);
+  font-size: 0.86rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.service-row__title {
+  margin: 0;
+  font-size: clamp(1.45rem, 2.4vw, 2rem);
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  transition: opacity var(--dur-2) ease;
+}
+
+.service-row__text {
+  margin: 0;
+  max-width: 46ch;
+  color: var(--text-body);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.service-row__arrow {
+  color: var(--text-soft);
+  transition: translate var(--dur-2) var(--ease-out), color var(--dur-2) ease;
+}
+
+.service-row:is(:hover, :focus-visible) .service-row__arrow {
+  color: #fff;
+  translate: 4px 0;
+}
+
+.service-row:focus-visible {
+  outline: 2px solid var(--page-accent-a);
+  outline-offset: 6px;
+  border-radius: 6px;
+}
+
+@media (min-width: 981px) {
+  .service-index {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    column-gap: clamp(40px, 6vw, 88px);
+    row-gap: 0;
+    align-items: start;
+  }
+
+  .service-row {
+    grid-column: 1;
+  }
+
+  .service-index > a.service-row:nth-of-type(1) { grid-row: 1; }
+  .service-index > a.service-row:nth-of-type(2) { grid-row: 2; }
+  .service-index > a.service-row:nth-of-type(3) { grid-row: 3; border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+
+  .service-row:not([data-active]) .service-row__title {
+    opacity: 0.55;
+  }
+
+  .service-slot,
+  .service-frame {
+    grid-column: 2;
+    grid-row: 1 / span 3;
+    align-self: start;
+  }
+
+  /* Die Fläche trägt den Skizzenrahmen, die Visuals liegen darüber. */
+  .service-frame {
+    display: block;
+  }
+
+  .service-frame__surface {
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background:
+      radial-gradient(70% 60% at 20% 10%, oklch(62% 0.26 342 / 0.16), transparent 70%),
+      radial-gradient(70% 60% at 90% 100%, oklch(60% 0.22 262 / 0.2), transparent 70%),
+      #0b0b0f;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+  }
+
+  .service-slot {
+    z-index: 1;
+    background: none;
+    border-color: transparent;
+    opacity: 0;
+    scale: 0.98;
+    pointer-events: none;
+    transition: opacity var(--dur-2) ease, scale var(--dur-2) var(--ease-out);
+  }
+
+  .service-slot[data-active] {
+    opacity: 1;
+    scale: 1;
+  }
+
+  /* Visuals erst zeigen, wenn der Rahmen gezeichnet ist. */
+  html.js-reveal .service-index:has(.service-frame:not(.is-drawn)) .service-slot {
+    opacity: 0;
+  }
+
+  html.js-reveal .service-index:has(.service-frame.is-drawn) .service-slot[data-active] {
+    transition-delay: 760ms;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Schrittliste mit Fortschrittslinie (Start, Lösungen)                 */
+/* ------------------------------------------------------------------ */
+
+.about-steps {
+  position: relative;
+  padding-left: 28px;
+}
+
+.about-steps::before,
+.about-steps::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 1px;
+}
+
+.about-steps::before {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.about-steps::after {
+  background: var(--page-title-gradient);
+  transform-origin: 50% 0;
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .about-steps::after {
+      animation: steps-progress linear both;
+      animation-timeline: view();
+      animation-range: entry 20% cover 70%;
+    }
+  }
+}
+
+@keyframes steps-progress {
+  from {
+    transform: scaleY(0);
   }
 }

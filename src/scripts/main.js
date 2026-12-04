@@ -8,6 +8,7 @@ import { initReveal } from './motion/reveal.js';
 import { initNav } from './motion/nav.js';
 import { initSpectrum } from './motion/spectrum.js';
 import { initSketch } from './motion/sketch.js';
+import { initServices } from './motion/services.js';
 
 const TIMING = {
   LIGHTBOX_INIT_DELAY:  100,
@@ -58,6 +59,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initFaqAnchorNavigation();
   initReveal();
   initSketch();
+  initServices();
   if (document.getElementById('contact-form')) initContactForm();
   if (document.querySelector('.lightbox-trigger')) setTimeout(initLightbox, TIMING.LIGHTBOX_INIT_DELAY);
   runWhenIdle(() => {
