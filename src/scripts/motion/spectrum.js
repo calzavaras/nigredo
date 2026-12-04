@@ -2,8 +2,9 @@
  * Lichtband im Kopfbereich (WebGL ohne Bibliothek).
  * Ein ruhiges, waagrechtes Band aus dem Spektrum der Seite. Auf der Startseite
  * folgt die Stärke der Bühnenphase (nigredo:phase), «Pause» hält es an.
- * Rendert nur sichtbar, mit halber Auflösung und höchstens 30 Bildern pro Sekunde;
- * unter 861 px und bei reduzierter Bewegung nur Standbilder.
+ * Rendert nur sichtbar: ab 861 px mit halber Auflösung und höchstens 30 Bildern pro Sekunde,
+ * darunter mit einem Drittel der Auflösung und höchstens 20 Bildern pro Sekunde.
+ * Bei reduzierter Bewegung nur ein Standbild.
  */
 
 const VERTEX = 'attribute vec2 p; void main(){ gl_Position = vec4(p, 0.0, 1.0); }';
@@ -49,6 +50,7 @@ const PHASE_INTENSITY = [0.03, 0.08, 0.18, 0.22];
 const SUBPAGE_INTENSITY = 0.18;
 const STILL_INTENSITY = 0.16;
 const FRAME_MS = 33;
+const FRAME_MS_SMALL = 50;
 
 function toRgb(value) {
   const probe = document.createElement('canvas');
@@ -123,7 +125,7 @@ export function initSpectrum() {
   const isHome = Boolean(document.querySelector('[data-home-stage]'));
   const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const desktop = window.matchMedia('(min-width: 861px)');
-  const stillMode = () => motion.matches || !desktop.matches;
+  const stillMode = () => motion.matches;
 
   let intensity = 0;
   let target = isHome ? PHASE_INTENSITY[0] : SUBPAGE_INTENSITY;
@@ -138,8 +140,9 @@ export function initSpectrum() {
 
   const resize = () => {
     const rect = canvas.getBoundingClientRect();
-    const w = Math.max(1, Math.round(rect.width / 2));
-    const h = Math.max(1, Math.round(rect.height / 2));
+    const divisor = desktop.matches ? 2 : 3;
+    const w = Math.max(1, Math.round(rect.width / divisor));
+    const h = Math.max(1, Math.round(rect.height / divisor));
     // Nur bei Breitenwechsel oder deutlicher Höhenänderung (mobile Adressleiste).
     if (w === width && Math.abs(h * 2 - height * 2) <= 120) return false;
     width = w;
@@ -163,13 +166,13 @@ export function initSpectrum() {
     }
   };
 
-  const stillValue = () => (isHome && !motion.matches ? target : STILL_INTENSITY);
+  const stillValue = () => STILL_INTENSITY;
 
   const frame = (now) => {
     rafId = 0;
     if (!shouldLoop()) return;
     rafId = requestAnimationFrame(frame);
-    if (now - last < FRAME_MS) return;
+    if (now - last < (desktop.matches ? FRAME_MS : FRAME_MS_SMALL)) return;
     last = now;
     intensity += (target - intensity) * 0.02;
     draw(intensity);
@@ -208,8 +211,6 @@ export function initSpectrum() {
     const step = Number(event.detail);
     if (!isHome || !(step in PHASE_INTENSITY)) return;
     target = PHASE_INTENSITY[step];
-    // Mobil: je Phasenwechsel ein neues Standbild mit dem Zielwert.
-    if (stillMode() && !motion.matches) draw(target);
   });
 
   let resizeTimer = 0;
@@ -221,7 +222,10 @@ export function initSpectrum() {
     }, 120);
   }, { passive: true });
   motion.addEventListener('change', sync);
-  desktop.addEventListener('change', sync);
+  desktop.addEventListener('change', () => {
+    if (resize()) draw(stillMode() ? stillValue() : intensity);
+    sync();
+  });
 
   canvas.addEventListener('webglcontextlost', (event) => {
     event.preventDefault();
