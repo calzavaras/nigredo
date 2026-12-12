@@ -17,14 +17,14 @@ const schema = JSON.stringify({
       "@type": "WebPage",
       "@id": "https://www.nigredo.ch/impressum/#webpage",
       "name": "Impressum | Nigredo",
-      "description": "Anschrift, Kontaktangaben, Haftungsausschluss und Urheberrecht von Nigredo in St. Gallen.",
+      "description": "Anbieter, Anschrift, E-Mail-Adresse, Haftungsausschluss und Urheberrecht von Nigredo in St. Gallen.",
       "url": "https://www.nigredo.ch/impressum/",
       "isPartOf": { "@id": "https://www.nigredo.ch/#website" },
       "breadcrumb": { "@id": "https://www.nigredo.ch/impressum/#breadcrumb" },
       "publisher": { "@id": "https://www.nigredo.ch/#organization" },
       "inLanguage": "de-CH",
       "datePublished": "2025-06-01",
-      "dateModified": "2026-07-31T12:00:00+02:00"
+      "dateModified": "2026-12-12T12:00:00+01:00"
     }
   ]
 });
@@ -32,7 +32,7 @@ const schema = JSON.stringify({
 
 <Layout
   title="Impressum | Nigredo"
-  description="Anschrift, Kontaktangaben, Haftungsausschluss und Urheberrecht von Nigredo in St. Gallen."
+  description="Anbieter, Anschrift, E-Mail-Adresse, Haftungsausschluss und Urheberrecht von Nigredo in St. Gallen."
   canonical="https://www.nigredo.ch/impressum/"
   schema={schema}
 >
@@ -50,22 +50,26 @@ const schema = JSON.stringify({
 
       <div class="legal-card-grid fade-up">
           <div class="card legal-card">
-            <span class="cta-label">Anschrift</span>
+            <span class="cta-label">Anbieter</span>
             <h2>Nigredo in St. Gallen</h2>
             <p class="legal-p">
               <strong>Nigredo</strong><br>
+              Inhaber: Marco Calzavara<br>
               Wildeggstrasse 37<br>
               9000 St. Gallen<br>
               Schweiz
             </p>
+            <p class="legal-p legal-p--note">Einzelunternehmen, nicht im Handelsregister eingetragen.</p>
           </div>
           <div class="card legal-card">
             <span class="cta-label">Kontakt</span>
             <h2>Kontakt</h2>
             <p class="legal-p">
-              E-Mail: <a class="legal-link" href="/kontakt/">Kontaktformular</a><br>
+              E-Mail: <a class="legal-link" href="mailto:hello@nigredo.ch">hello@nigredo.ch</a><br>
+              Formular: <a class="legal-link" href="/kontakt/">Kontaktformular</a><br>
               Web: <a class="legal-link" href="https://www.nigredo.ch/">www.nigredo.ch</a>
             </p>
+            <p class="legal-p legal-p--note">Verantwortlich für den Inhalt dieser Website: Marco Calzavara.</p>
           </div>
       </div>
 
@@ -82,8 +86,18 @@ const schema = JSON.stringify({
           </section>
 
           <section class="legal-section">
+          <h2>Angebote und Vertragsschluss</h2>
+          <p>Die auf dieser Website beschriebenen Leistungen sind keine verbindlichen Offerten. Über die Website wird kein Vertrag abgeschlossen. Ein Auftrag kommt erst durch eine individuelle Vereinbarung zustande.</p>
+          </section>
+
+          <section class="legal-section">
           <h2>Urheberrechte</h2>
           <p>Die Urheber- und alle anderen Rechte an Inhalten, Bildern, Fotos oder anderen Dateien auf der Website gehören ausschliesslich Nigredo / Marco Calzavara oder den speziell genannten Rechtsinhabern. Für die Reproduktion jeglicher Elemente ist die schriftliche Zustimmung der Urheberrechtsträger im Voraus einzuholen.</p>
+          </section>
+          <section class="legal-section">
+          <h2>Datenschutz und anwendbares Recht</h2>
+          <p>Wie Personendaten auf dieser Website bearbeitet werden, steht in der <a class="legal-link" href="/datenschutz/">Datenschutzerklärung</a>. Es gilt Schweizer Recht.</p>
+          <p class="legal-stand">Stand: Dezember 2026</p>
           </section>
       </div>
 
@@ -96,5 +110,11 @@ const schema = JSON.stringify({
     --page-accent-a: var(--imprint-neon-a);
     --page-accent-b: var(--imprint-neon-b);
     --page-accent: var(--imprint-neon-b);
+  }
+
+  .legal-p--note {
+    margin-top: 14px;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
   }
 </style>

@@ -124,7 +124,7 @@ export default defineConfig({
         else if (url === 'https://www.nigredo.ch/impressum/' || url === 'https://www.nigredo.ch/datenschutz/') {
           item.priority = 0.3;
           item.changefreq = 'yearly';
-          item.lastmod = new Date(url.endsWith('/datenschutz/') ? '2026-10-28' : '2026-07-31');
+          item.lastmod = new Date('2026-12-12');
         }
         return item;
       },

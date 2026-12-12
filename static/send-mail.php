@@ -36,6 +36,14 @@ $ipHash   = hash('sha256', $ip);
 $rlFile   = sys_get_temp_dir() . '/nigredo_rl_' . $ipHash;
 $now      = time();
 $cooldown = 60;
+
+// Abgelaufene Sperrdateien entfernen, damit kein IP-Hash länger als eine Stunde liegen bleibt.
+foreach (glob(sys_get_temp_dir() . '/nigredo_rl_*') ?: [] as $staleFile) {
+    if ($staleFile !== $rlFile && is_file($staleFile) && $now - (int) @filemtime($staleFile) > 3600) {
+        @unlink($staleFile);
+    }
+}
+
 $rlHandle = fopen($rlFile, 'c+');
 
 function closeRateLimitHandle($handle): void

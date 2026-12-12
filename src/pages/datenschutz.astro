@@ -17,14 +17,14 @@ const schema = JSON.stringify({
       "@type": "WebPage",
       "@id": "https://www.nigredo.ch/datenschutz/#webpage",
       "name": "Datenschutz | Nigredo",
-      "description": "Datenschutzerklärung von Nigredo zu Hosting, Umami Cloud, Kontaktformular, Sicherheitscookies und deinen Rechten.",
+      "description": "Datenschutzerklärung von Nigredo nach Schweizer DSG: Hosting, Umami Cloud, Kontaktformular, Cookies, Empfänger im Ausland und deine Rechte.",
       "url": "https://www.nigredo.ch/datenschutz/",
       "isPartOf": { "@id": "https://www.nigredo.ch/#website" },
       "breadcrumb": { "@id": "https://www.nigredo.ch/datenschutz/#breadcrumb" },
       "publisher": { "@id": "https://www.nigredo.ch/#organization" },
       "inLanguage": "de-CH",
       "datePublished": "2025-06-01",
-      "dateModified": "2026-10-28T12:00:00+01:00"
+      "dateModified": "2026-12-12T12:00:00+01:00"
     }
   ]
 });
@@ -32,7 +32,7 @@ const schema = JSON.stringify({
 
 <Layout
   title="Datenschutz | Nigredo"
-  description="Datenschutzerklärung von Nigredo zu Hosting, Umami Cloud, Kontaktformular, Sicherheitscookies und deinen Rechten."
+  description="Datenschutzerklärung von Nigredo nach Schweizer DSG: Hosting, Umami Cloud, Kontaktformular, Cookies, Empfänger im Ausland und deine Rechte."
   canonical="https://www.nigredo.ch/datenschutz/"
   schema={schema}
 >
@@ -54,13 +54,15 @@ const schema = JSON.stringify({
             <span class="legal-num">01</span>
             <div>
               <h2>Verantwortliche Stelle</h2>
-              <p>Verantwortlich für die Datenverarbeitung auf dieser Website:</p>
+              <p>Verantwortlich für die Bearbeitung von Personendaten auf dieser Website:</p>
               <div class="legal-address">
                 <strong>Nigredo</strong><br>
                 Marco Calzavara<br>
                 Wildeggstrasse 37<br>
-                9000 St. Gallen, Schweiz
+                9000 St. Gallen, Schweiz<br>
+                E-Mail: <a class="legal-link" href="mailto:hello@nigredo.ch">hello@nigredo.ch</a>
               </div>
+              <p>Diese Erklärung richtet sich nach dem Schweizer Datenschutzgesetz (DSG). Für Anliegen zum Datenschutz erreichst du mich per E-Mail oder über das Kontaktformular.</p>
               <a class="btn btn-ghost legal-btn" href="/kontakt/">Kontaktformular öffnen</a>
             </div>
           </section>
@@ -68,19 +70,20 @@ const schema = JSON.stringify({
           <section class="legal-item">
             <span class="legal-num">02</span>
             <div>
-              <h2>Hosting</h2>
-              <p>Diese Website wird bei <strong>Hosttech</strong> in der Schweiz gehostet. Beim Aufruf verarbeitet der Hostinganbieter automatisch technische Verbindungsdaten wie IP-Adresse, Browsertyp, Betriebssystem, Datum und Uhrzeit. Diese Serverprotokolle dienen dem sicheren und zuverlässigen Betrieb der Website.</p>
+              <h2>Hosting und Serverprotokolle</h2>
+              <p>Diese Website wird bei <strong>Hosttech</strong> in der Schweiz gehostet. Beim Aufruf bearbeitet der Hostinganbieter als Auftragsbearbeiter automatisch technische Verbindungsdaten wie IP-Adresse, Browsertyp, Betriebssystem, aufgerufene Adresse, Datum und Uhrzeit.</p>
+              <p>Zweck ist der sichere und zuverlässige Betrieb der Website, etwa die Abwehr von Angriffen und die Fehlersuche. Die Protokolle werden nicht mit anderen Daten zusammengeführt und nach der beim Hostinganbieter üblichen Frist gelöscht.</p>
             </div>
           </section>
 
           <section class="legal-item">
             <span class="legal-num">03</span>
             <div>
-              <h2>Analyse und Cookies</h2>
-              <p>Diese Website nutzt <strong>Umami Cloud ausschliesslich mit deiner ausdrücklichen Zustimmung</strong> für eine sparsame Reichweitenmessung. Ohne Zustimmung wird das Analyseskript nicht geladen und keine Verbindung zu Umami aufgebaut. Ablehnen und Annehmen sind im Banner gleichwertig erreichbar. Im Bereich «Einstellungen» kannst du deine Auswahl gezielt speichern.</p>
-              <p>Bei aktivierter Analyse werden Seitenaufrufe und technische Nutzungsdaten wie verweisende Seite, Browser, Betriebssystem, Gerätetyp und ungefähres Herkunftsland verarbeitet. Suchparameter und URL-Fragmente werden aus der erfassten Seitenadresse ausgeschlossen. Automatische Klickereignisse und Sitzungsaufzeichnungen sind nicht aktiviert. Umami setzt keine Analysecookies ein. Die Verarbeitung erfolgt durch den externen Anbieter Umami; für das Cloudangebot nennt Umami Serverstandorte in der Europäischen Union und den USA.</p>
-              <p>Deine Auswahl wird für 180 Tage ausschliesslich im lokalen Browserspeicher unter «nigredo-consent» abgelegt. Danach fragen wir erneut. Über «Cookie-Einstellungen» im Footer kannst du die Auswahl jederzeit ändern oder deine Zustimmung widerrufen. Der Widerruf verhindert weitere Analyseereignisse; bereits übermittelte Daten werden dadurch nicht rückwirkend entfernt. Ist der Browserspeicher gesperrt, gilt deine Auswahl nur für die aktuelle Seite.</p>
-              <p>Technische Verbindungsdaten beim Hosting fallen unabhängig von der Analyseauswahl an. Beim Absenden des Kontaktformulars können technisch notwendige Sicherheits- und Sitzungscookies gesetzt werden. Sie dienen ausschliesslich dem Schutz vor missbräuchlichen Anfragen.</p>
+              <h2>Analyse mit Umami</h2>
+              <p>Diese Website nutzt <strong>Umami Cloud ausschliesslich mit deiner ausdrücklichen Zustimmung</strong> für eine sparsame Reichweitenmessung. Zweck ist, Inhalte und Bedienung der Website zu verbessern. Ohne Zustimmung wird das Analyseskript nicht geladen und keine Verbindung zu Umami aufgebaut. Ablehnen und Annehmen sind im Banner gleichwertig erreichbar. Im Bereich «Einstellungen» kannst du deine Auswahl gezielt speichern.</p>
+              <p>Bei aktivierter Analyse werden Seitenaufrufe und technische Nutzungsdaten wie verweisende Seite, Browser, Betriebssystem, Gerätetyp und ungefähres Herkunftsland bearbeitet. Suchparameter und URL-Fragmente werden aus der erfassten Seitenadresse ausgeschlossen. Automatische Klickereignisse und Sitzungsaufzeichnungen sind nicht aktiviert. Umami setzt keine Analysecookies ein. Nach Angaben von Umami wird die IP-Adresse nicht in den Analysedaten gespeichert; sie wird kurzzeitig für die Zustellung, eine Besucherkennung und den ungefähren Standort verwendet und kann in Betriebs- und Sicherheitsprotokollen des Anbieters anfallen. Ich erstelle keine Nutzerprofile und führe die Daten nicht mit anderen Angaben zusammen.</p>
+              <p>Empfänger ist die <strong>Umami Software, Inc.</strong>, San Francisco, USA, als Auftragsbearbeiterin samt ihren technischen Dienstleistern. Die Daten können in der <strong>Europäischen Union und in den USA</strong> bearbeitet werden. Für die USA besteht kein allgemeiner Angemessenheitsbeschluss des Bundesrates. Die Bekanntgabe stützt sich auf deine ausdrückliche Zustimmung und auf den Auftragsbearbeitungsvertrag von Umami mit Standarddatenschutzklauseln samt Anpassungen für die Schweiz. Die Analysedaten bleiben höchstens so lange gespeichert, wie es der genutzte Umami-Tarif vorsieht.</p>
+              <p>Über «Cookie-Einstellungen» im Footer kannst du die Auswahl jederzeit ändern oder deine Zustimmung widerrufen. Der Widerruf verhindert weitere Analyseereignisse; bereits übermittelte Daten werden dadurch nicht rückwirkend entfernt.</p>
               <button type="button" class="cookie-settings-link" data-cookie-settings hidden>Cookie-Einstellungen öffnen</button>
             </div>
           </section>
@@ -88,25 +91,67 @@ const schema = JSON.stringify({
           <section class="legal-item">
             <span class="legal-num">04</span>
             <div>
-              <h2>Kontaktaufnahme</h2>
-              <p>Wenn du das Kontaktformular nutzt, werden dein Name, deine E-Mail-Adresse, optional deine Telefonnummer und dein Betreff sowie deine Nachricht verarbeitet. Die Angaben werden als E-Mail an mein Postfach übermittelt und dort zur Bearbeitung deiner Anfrage gespeichert. Der dabei eingesetzte E-Mail-Anbieter kann an der Übertragung und Speicherung beteiligt sein.</p>
-              <p>Zum Schutz vor Spam wird die IP Adresse für eine kurze Zugriffssperre in einen Hashwert umgewandelt. Das Kontaktformular speichert dabei keine lesbare IP Adresse.</p>
+              <h2>Cookies und lokaler Speicher</h2>
+              <p>Diese Website setzt keine Cookies für Werbung oder Analyse. Verwendet werden nur diese technisch notwendigen Einträge:</p>
+              <ul class="legal-list">
+                <li><strong>«nigredo-consent»</strong> im lokalen Browserspeicher: speichert deine Auswahl zur Analyse für 180 Tage. Danach frage ich erneut. Ist der Browserspeicher gesperrt, gilt deine Auswahl nur für die aktuelle Seite.</li>
+                <li><strong>«_csrf»</strong> (Cookie, eine Stunde): wird erst beim Absenden des Kontaktformulars gesetzt und schützt vor gefälschten Anfragen.</li>
+                <li><strong>Sitzungscookie des Servers</strong> (bis zum Schliessen des Browsers): wird beim Absenden des Kontaktformulars gesetzt und begrenzt wiederholte Anfragen.</li>
+              </ul>
+              <p>Diese Einträge werden nicht an Dritte weitergegeben. Du kannst sie in den Einstellungen deines Browsers jederzeit löschen oder das Speichern sperren; das Kontaktformular funktioniert dann unter Umständen nicht.</p>
             </div>
           </section>
 
           <section class="legal-item">
             <span class="legal-num">05</span>
             <div>
-              <h2>Deine Rechte</h2>
-              <p>Du hast im Rahmen des anwendbaren Datenschutzrechts insbesondere das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung deiner Personendaten. Nutze dafür das Kontaktformular und beschreibe kurz, worum es geht.</p>
+              <h2>Kontaktaufnahme</h2>
+              <p>Wenn du das Kontaktformular nutzt oder mir eine E-Mail schreibst, bearbeite ich deinen Namen, deine E-Mail-Adresse, optional deine Telefonnummer und deinen Betreff sowie deine Nachricht. Zweck ist, deine Anfrage zu beantworten und ein mögliches Projekt vorzubereiten. Die Angaben nutze ich nicht für Werbung oder Newsletter und gebe sie nicht an Dritte zur eigenen Verwendung weiter.</p>
+              <p>Die Angaben aus dem Formular werden über den Server des Hostinganbieters als E-Mail an mein Postfach zugestellt. Für E-Mails nutze ich Gmail von <strong>Google</strong> (Google Ireland Limited, Irland, und Google LLC, USA). Die Daten können dabei in der <strong>Europäischen Union und in den USA</strong> bearbeitet werden. Die EU-Staaten bieten nach Schweizer Recht einen angemessenen Datenschutz. Google LLC ist unter dem Swiss-U.S. Data Privacy Framework zertifiziert; für zertifizierte Unternehmen anerkennt der Bundesrat einen angemessenen Schutz.</p>
+              <p>Anfragen lösche ich, sobald sie erledigt sind und kein Auftrag daraus entsteht, spätestens nach zwölf Monaten. Entsteht ein Auftrag, bewahre ich die Geschäftskorrespondenz so lange auf, wie es die gesetzliche Aufbewahrungspflicht von zehn Jahren verlangt.</p>
+              <p>Zum Schutz vor Spam wird die IP-Adresse für eine kurze Zugriffssperre in einen Hashwert umgewandelt. Das Kontaktformular speichert keine lesbare IP-Adresse; der Hashwert wird nach spätestens einer Stunde gelöscht.</p>
             </div>
           </section>
 
           <section class="legal-item">
             <span class="legal-num">06</span>
             <div>
-              <h2>Verschlüsselte Verbindung</h2>
-              <p>Diese Website überträgt Daten über eine verschlüsselte HTTPS-Verbindung. Du erkennst sie am «https://» in der Adresszeile und am Schloss-Symbol im Browser.</p>
+              <h2>Links zu anderen Websites</h2>
+              <p>Diese Website verlinkt auf fremde Angebote, zum Beispiel auf LinkedIn und auf Websites von Kundinnen und Kunden. Es sind gewöhnliche Links ohne eingebettete Inhalte: Daten fliessen erst, wenn du den Link öffnest. Ab dann gilt die Datenschutzerklärung des jeweiligen Anbieters. Schriften, Bilder und Skripte dieser Website werden vom eigenen Server geladen.</p>
+            </div>
+          </section>
+
+          <section class="legal-item">
+            <span class="legal-num">07</span>
+            <div>
+              <h2>Deine Rechte</h2>
+              <p>Du hast im Rahmen des Schweizer Datenschutzrechts insbesondere das Recht,</p>
+              <ul class="legal-list">
+                <li>Auskunft darüber zu verlangen, ob und welche Personendaten ich über dich bearbeite,</li>
+                <li>unrichtige Daten berichtigen zu lassen,</li>
+                <li>die Löschung deiner Daten zu verlangen oder der Bearbeitung zu widersprechen,</li>
+                <li>die Herausgabe deiner Daten in einem gängigen elektronischen Format zu verlangen,</li>
+                <li>eine erteilte Zustimmung jederzeit für die Zukunft zu widerrufen.</li>
+              </ul>
+              <p>Schreib dafür an <a class="legal-link" href="mailto:hello@nigredo.ch">hello@nigredo.ch</a> oder nutze das Kontaktformular. Die Auskunft ist in der Regel kostenlos und erfolgt innert 30 Tagen. Zum Schutz deiner Daten kann ich einen Nachweis deiner Identität verlangen. Gesetzliche Aufbewahrungspflichten können einer Löschung entgegenstehen.</p>
+              <p>Wenn du der Ansicht bist, dass eine Bearbeitung gegen das Datenschutzrecht verstösst, kannst du dich an den Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) wenden: <a class="legal-link" href="https://www.edoeb.admin.ch/" rel="noopener" target="_blank">www.edoeb.admin.ch</a>.</p>
+            </div>
+          </section>
+
+          <section class="legal-item">
+            <span class="legal-num">08</span>
+            <div>
+              <h2>Sicherheit</h2>
+              <p>Diese Website überträgt Daten über eine verschlüsselte HTTPS-Verbindung. Du erkennst sie am «https://» in der Adresszeile. Zusätzliche Sicherheitsvorgaben des Servers begrenzen, welche Inhalte geladen werden dürfen. Es finden weder automatisierte Einzelentscheidungen noch ein Profiling statt.</p>
+            </div>
+          </section>
+
+          <section class="legal-item">
+            <span class="legal-num">09</span>
+            <div>
+              <h2>Änderungen</h2>
+              <p>Diese Erklärung passe ich an, wenn sich die Website, die eingesetzten Dienste oder die Rechtslage ändern. Es gilt die hier veröffentlichte Fassung.</p>
+              <p class="legal-stand">Stand: Dezember 2026</p>
             </div>
           </section>
         </div>
