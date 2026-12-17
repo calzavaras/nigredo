@@ -30,6 +30,10 @@ RewriteRule ^index\.html$ https://www.nigredo.ch/ [L,R=301]
 RewriteCond %{THE_REQUEST} \s/+(.+)/index\.html[\s?] [NC]
 RewriteRule ^(.+)/index\.html$ https://www.nigredo.ch/$1/ [L,R=301]
 
+# Frühere Einstiegsseiten aus der Search Console
+RewriteRule ^loesungen/?$ https://www.nigredo.ch/digitale-loesungen/ [L,R=301]
+RewriteRule ^ueber-uns/?$ https://www.nigredo.ch/marco-calzavara/ [L,R=301]
+
 # Entfernte SEO-Landingpages dauerhaft auf die beste kanonische Zielseite führen
 RewriteRule ^faq-webdesign/?$ https://www.nigredo.ch/haeufige-fragen/ [L,R=301]
 RewriteRule ^lokale-seo/?$ https://www.nigredo.ch/digitale-loesungen/ [L,R=301]
